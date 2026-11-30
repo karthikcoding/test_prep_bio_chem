@@ -1,0 +1,2602 @@
+[
+ {
+  "id": 1,
+  "category": "Unit 2: Cells",
+  "topic": "Endomembrane System",
+  "question": "What is a key functional difference between rough ER and smooth ER?",
+  "options": [
+   "Rough ER produces ATP, while smooth ER produces proteins",
+   "Rough ER is found only in plant cells, while smooth ER is found only in animal cells",
+   "Rough ER has membrane-bound ribosomes for protein synthesis, while smooth ER lacks ribosomes and is involved in lipid synthesis and detoxification"
+  ],
+  "correct": 2,
+  "explanation": "Rough ER's surface-bound ribosomes synthesize proteins (often for secretion or membranes), while smooth ER, lacking ribosomes, specializes in lipid synthesis and detoxifying harmful substances."
+ },
+ {
+  "id": 2,
+  "category": "Unit 2: Cells",
+  "topic": "Active Transport",
+  "question": "The Na+/K+ pump is an example of active transport because it:",
+  "options": [
+   "Moves ions down their concentration gradient without using energy",
+   "Only functions during cell division",
+   "Uses ATP to move ions against their concentration gradients"
+  ],
+  "correct": 2,
+  "explanation": "The sodium-potassium pump (an ATPase) uses energy from ATP hydrolysis to pump Na+ out of and K+ into the cell, both against their concentration gradients, helping establish the membrane potential."
+ },
+ {
+  "id": 3,
+  "category": "Unit 2: Cells",
+  "topic": "Facilitated Diffusion",
+  "question": "Aquaporins are channel proteins that specifically facilitate the rapid movement of which molecule across membranes?",
+  "options": [
+   "Sodium ions",
+   "Glucose",
+   "Water"
+  ],
+  "correct": 2,
+  "explanation": "Aquaporins are specialized channel proteins that allow large quantities of water to move quickly across membranes via facilitated diffusion, following the water potential gradient."
+ },
+ {
+  "id": 4,
+  "category": "Unit 2: Cells",
+  "topic": "Cell Size & SA:V",
+  "question": "Smaller organisms tend to have a higher metabolic rate per unit body mass than larger organisms mainly because:",
+  "options": [
+   "Their higher surface area-to-volume ratio allows for more efficient heat and material exchange, requiring more constant metabolic activity",
+   "They lack cell membranes entirely",
+   "They have fewer mitochondria per cell"
+  ],
+  "correct": 0,
+  "explanation": "Because smaller organisms/cells have a larger surface area relative to their volume, they lose heat and exchange materials more rapidly, which is linked to higher mass-specific metabolic rates."
+ },
+ {
+  "id": 5,
+  "category": "Unit 3: Cellular Energetics",
+  "topic": "Photosynthesis",
+  "question": "The process by which the flow of protons through ATP synthase drives ATP formation during photosynthesis is called:",
+  "options": [
+   "Oxidative phosphorylation",
+   "Photophosphorylation",
+   "Fermentation"
+  ],
+  "correct": 1,
+  "explanation": "Photophosphorylation specifically refers to ATP synthesis driven by a proton gradient generated during the light reactions of photosynthesis (as protons flow through ATP synthase in the thylakoid membrane)."
+ },
+ {
+  "id": 6,
+  "category": "Unit 1: Chemistry of Life",
+  "topic": "Proteins",
+  "question": "Which of the following interactions can contribute to a protein's tertiary structure?",
+  "options": [
+   "Hydrogen bonds, hydrophobic interactions, ionic interactions, and disulfide bridges between R groups",
+   "Only peptide bonds between adjacent amino acids",
+   "Base-pairing between complementary R groups"
+  ],
+  "correct": 0,
+  "explanation": "Tertiary structure is the overall 3D shape of a single polypeptide, stabilized by multiple types of interactions between R groups, including hydrogen bonds, hydrophobic interactions, ionic bonds, and disulfide bridges."
+ },
+ {
+  "id": 7,
+  "category": "Unit 1: Chemistry of Life",
+  "topic": "Carbohydrates",
+  "question": "What is the correct relationship between a monosaccharide and a polysaccharide?",
+  "options": [
+   "A polysaccharide is always a single glucose molecule in a ring form",
+   "A monosaccharide is the monomer; a polysaccharide is the polymer made of many monosaccharides",
+   "A monosaccharide is a type of lipid, while a polysaccharide is a type of protein"
+  ],
+  "correct": 1,
+  "explanation": "Carbohydrates follow a monomer-polymer pattern: monosaccharides (simple sugars like glucose) are linked by covalent bonds to form polysaccharides (complex carbs like starch, glycogen, and cellulose)."
+ },
+ {
+  "id": 8,
+  "category": "Unit 4: Cell Communication & Cell Cycle",
+  "topic": "Mitosis",
+  "question": "During anaphase of mitosis, what happens to the sister chromatids?",
+  "options": [
+   "They remain paired and do not move",
+   "They condense for the first time",
+   "They separate and are pulled toward opposite poles of the cell by spindle fibers"
+  ],
+  "correct": 2,
+  "explanation": "Anaphase is defined by the separation of sister chromatids, which are pulled apart and move toward opposite spindle poles, ensuring each new cell receives a complete set of chromosomes."
+ },
+ {
+  "id": 9,
+  "category": "Unit 1: Chemistry of Life",
+  "topic": "Water & Hydrogen Bonding",
+  "question": "Adhesion, as it relates to water, refers to:",
+  "options": [
+   "The repulsion of water molecules from polar surfaces",
+   "The attraction of water molecules to other polar surfaces or substances",
+   "The attraction of water molecules to each other"
+  ],
+  "correct": 1,
+  "explanation": "Adhesion is the attractive force between water molecules and other polar substances (like the walls of a glass capillary tube or plant xylem), distinct from cohesion, which is attraction between water molecules themselves."
+ },
+ {
+  "id": 10,
+  "category": "Unit 5: DNA & Heredity",
+  "topic": "DNA Replication",
+  "question": "DNA replication is described as 'semiconservative' because:",
+  "options": [
+   "Each new DNA double helix consists of one original (parental) strand and one newly synthesized strand",
+   "Both strands of the new DNA molecule are entirely new, with no original DNA retained",
+   "Both strands of the new DNA molecule are entirely original, with nothing newly synthesized"
+  ],
+  "correct": 0,
+  "explanation": "Semiconservative replication means each of the two resulting DNA molecules retains one original parental strand as a template, paired with one newly synthesized complementary strand."
+ },
+ {
+  "id": 11,
+  "category": "Unit 4: Cell Communication & Cell Cycle",
+  "topic": "Feedback",
+  "question": "Which of the following is an example of positive feedback in a biological system?",
+  "options": [
+   "The onset and progression of labor contractions during childbirth",
+   "A thermostat maintaining a constant room temperature",
+   "Insulin reducing blood glucose levels after a meal"
+  ],
+  "correct": 0,
+  "explanation": "During labor, contractions stimulate the release of oxytocin, which increases contraction intensity — further amplifying the response rather than reducing it, which is characteristic of positive feedback."
+ },
+ {
+  "id": 12,
+  "category": "Unit 2: Cells",
+  "topic": "Endomembrane System",
+  "question": "Which structure is part of the endomembrane system and physically surrounds the cell's genetic material?",
+  "options": [
+   "Nuclear envelope",
+   "Mitochondria",
+   "Ribosome"
+  ],
+  "correct": 0,
+  "explanation": "The nuclear envelope, a double membrane structure continuous with the ER, is part of the endomembrane system and encloses the DNA within the nucleus."
+ },
+ {
+  "id": 13,
+  "category": "Unit 4: Cell Communication & Cell Cycle",
+  "topic": "Signal Transduction",
+  "question": "G protein-coupled receptors (GPCRs) are an important example of:",
+  "options": [
+   "A type of receptor protein found in eukaryotic cell signaling pathways",
+   "An enzyme that synthesizes glucose",
+   "A structural protein found only in the cell wall"
+  ],
+  "correct": 0,
+  "explanation": "GPCRs are a major class of cell-surface receptor proteins in eukaryotes that, upon ligand binding, activate intracellular G proteins to initiate a signaling cascade."
+ },
+ {
+  "id": 14,
+  "category": "Unit 5: DNA & Heredity",
+  "topic": "DNA/RNA Structure",
+  "question": "Purine bases (adenine and guanine) differ structurally from pyrimidine bases (cytosine, thymine, uracil) in that purines have:",
+  "options": [
+   "A single-ring structure, while pyrimidines have a double-ring structure",
+   "A double-ring structure, while pyrimidines have a single-ring structure",
+   "No rings at all, unlike pyrimidines"
+  ],
+  "correct": 1,
+  "explanation": "Purines (A and G) are larger, double-ringed molecules, while pyrimidines (C, T, U) are smaller, single-ringed molecules. This size difference is why a purine always pairs with a pyrimidine to maintain consistent helix width."
+ },
+ {
+  "id": 15,
+  "category": "Unit 3: Cellular Energetics",
+  "topic": "Cellular Respiration",
+  "question": "Why does decoupling oxidative phosphorylation from electron transport generate heat, and how can this be useful?",
+  "options": [
+   "It converts all ATP directly into glucose for storage",
+   "Energy that would normally be used to make ATP is released as heat instead, which endothermic organisms can use to help regulate body temperature",
+   "It stops cellular respiration completely with no benefit to the organism"
+  ],
+  "correct": 1,
+  "explanation": "When the proton gradient's energy isn't captured by ATP synthase (decoupled), that energy dissipates as heat. Some endothermic organisms exploit this process (e.g., in brown fat) to help generate body heat."
+ },
+ {
+  "id": 16,
+  "category": "Unit 1: Chemistry of Life",
+  "topic": "Water & Hydrogen Bonding",
+  "question": "Why does water have unusually high surface tension compared to most other liquids?",
+  "options": [
+   "Hydrogen bonds between adjacent water molecules create cohesion at the surface",
+   "Oxygen atoms in water form ionic bonds with each other",
+   "Water molecules are nonpolar, so they repel the air above them"
+  ],
+  "correct": 0,
+  "explanation": "Water's polarity leads to hydrogen bonding between molecules. This cohesion (water molecules sticking to each other) is what produces surface tension, as well as capillary action (adhesion) in plants."
+ },
+ {
+  "id": 17,
+  "category": "Unit 1: Chemistry of Life",
+  "topic": "Proteins",
+  "question": "Amino acids are linked together into a polypeptide chain by which type of bond?",
+  "options": [
+   "Hydrogen bonds between R groups",
+   "Peptide bonds (covalent bonds between the carboxyl group of one amino acid and the amine group of another)",
+   "Ionic bonds between phosphate groups"
+  ],
+  "correct": 1,
+  "explanation": "A peptide bond is a covalent bond formed via dehydration synthesis between the carboxyl group (-COOH) of one amino acid and the amine group (-NH2) of the next."
+ },
+ {
+  "id": 18,
+  "category": "Unit 2: Cells",
+  "topic": "Cell Compartmentalization",
+  "question": "What is a major advantage of compartmentalizing metabolic reactions within membrane-bound organelles in eukaryotic cells?",
+  "options": [
+   "It eliminates the need for any enzymes in the cell",
+   "It prevents the cell from ever needing energy",
+   "It increases the surface area available for reactions and minimizes competing or incompatible reactions from interfering with each other"
+  ],
+  "correct": 2,
+  "explanation": "Compartmentalization allows incompatible chemical reactions to occur simultaneously in different organelles without interfering, and increases the surface area (e.g., membrane folds) available for those reactions."
+ },
+ {
+  "id": 19,
+  "category": "Unit 5: DNA & Heredity",
+  "topic": "Non-Mendelian Genetics",
+  "question": "Codominance occurs when:",
+  "options": [
+   "One allele completely masks the other, so only one trait appears",
+   "Both alleles in a heterozygote are fully and separately expressed, producing a distinct phenotype showing both traits",
+   "Neither allele is ever expressed in the phenotype"
+  ],
+  "correct": 1,
+  "explanation": "In codominance, both alleles contribute visibly and equally to the phenotype (such as AB blood type, where both A and B antigens are expressed), rather than one allele dominating or blending with the other."
+ },
+ {
+  "id": 20,
+  "category": "Unit 5: DNA & Heredity",
+  "topic": "Non-Mendelian Genetics",
+  "question": "Gene mapping (genetic mapping) uses the frequency of recombination between linked genes to:",
+  "options": [
+   "Predict an organism's phenotype with 100% certainty",
+   "Estimate the relative distance between genes on a chromosome",
+   "Determine the exact nucleotide sequence of a gene"
+  ],
+  "correct": 1,
+  "explanation": "Because crossing over frequency between two genes correlates with the physical distance between them, recombination frequency can be used to estimate relative map distances (in map units) along a chromosome."
+ },
+ {
+  "id": 21,
+  "category": "Unit 2: Cells",
+  "topic": "Mitochondria & Chloroplasts",
+  "question": "Mitochondria provide separate compartments within the cell mainly to:",
+  "options": [
+   "Store the cell's entire supply of lipids",
+   "Allow different metabolic reactions of aerobic cellular respiration to occur efficiently and in sequence",
+   "House ribosomal subunits exclusively for export"
+  ],
+  "correct": 1,
+  "explanation": "The mitochondrion's compartments (outer membrane, intermembrane space, inner membrane, matrix) separate the different stages of aerobic respiration, allowing reactions and gradients to be organized efficiently."
+ },
+ {
+  "id": 22,
+  "category": "Unit 5: DNA & Heredity",
+  "topic": "DNA Replication",
+  "question": "On the lagging strand, DNA is synthesized:",
+  "options": [
+   "Discontinuously, in short fragments that are later joined together by ligase",
+   "In the 3' to 5' direction directly by DNA polymerase",
+   "Continuously, in one unbroken strand"
+  ],
+  "correct": 0,
+  "explanation": "Because DNA polymerase only synthesizes in the 5' to 3' direction, and the lagging strand's template runs in the opposite orientation relative to the replication fork's movement, it must be synthesized discontinuously as Okazaki fragments, later joined by DNA ligase."
+ },
+ {
+  "id": 23,
+  "category": "Unit 1: Chemistry of Life",
+  "topic": "Nucleic Acids",
+  "question": "A nucleotide monomer is composed of which three parts?",
+  "options": [
+   "A five-carbon sugar, a phosphate group, and a nitrogenous base",
+   "Two sugars and one phosphate group",
+   "An amino acid, a fatty acid, and a sugar"
+  ],
+  "correct": 0,
+  "explanation": "Each nucleotide consists of a five-carbon sugar (deoxyribose or ribose), a phosphate group, and one of several nitrogenous bases."
+ },
+ {
+  "id": 24,
+  "category": "Unit 3: Cellular Energetics",
+  "topic": "Photosynthesis",
+  "question": "In a chloroplast, where do the light-dependent reactions of photosynthesis take place?",
+  "options": [
+   "In the thylakoid membrane (organized into grana)",
+   "In the mitochondrial matrix",
+   "In the stroma, outside the thylakoids"
+  ],
+  "correct": 0,
+  "explanation": "The light-dependent reactions occur in the thylakoid membranes, which are organized into stacks called grana. The light-independent reactions (Calvin cycle) occur in the stroma."
+ },
+ {
+  "id": 25,
+  "category": "Unit 1: Chemistry of Life",
+  "topic": "Elements of Life",
+  "question": "Which macromolecule class uniquely requires nitrogen in essentially all of its monomer units (not just occasionally)?",
+  "options": [
+   "Lipids (fatty acids always contain nitrogen)",
+   "Proteins (amino acids all contain an amine group with nitrogen)",
+   "Carbohydrates (monosaccharides always contain nitrogen)"
+  ],
+  "correct": 1,
+  "explanation": "Every amino acid monomer contains an amine group, so nitrogen is a universal component of proteins. Nucleic acids also require nitrogen (in their bases), but carbohydrates and most lipids do not."
+ },
+ {
+  "id": 26,
+  "category": "Unit 5: DNA & Heredity",
+  "topic": "Meiosis",
+  "question": "During which stage of meiosis do homologous chromosomes pair up and potentially exchange genetic material through crossing over?",
+  "options": [
+   "Metaphase II",
+   "Anaphase II",
+   "Prophase I"
+  ],
+  "correct": 2,
+  "explanation": "In prophase I, homologous chromosomes pair via synapsis, and non-sister chromatids can exchange genetic segments through crossing over (recombination) at points called chiasmata."
+ },
+ {
+  "id": 27,
+  "category": "Unit 3: Cellular Energetics",
+  "topic": "Cellular Respiration",
+  "question": "The folding of the inner mitochondrial membrane into cristae primarily serves to:",
+  "options": [
+   "Increase surface area, allowing more ATP to be synthesized",
+   "House the chloroplast's photosystems",
+   "Decrease the number of proteins embedded in the membrane"
+  ],
+  "correct": 0,
+  "explanation": "Just like increased surface area improves efficiency elsewhere in biology, the folded cristae of the inner mitochondrial membrane provide more space for electron transport chain complexes and ATP synthase, boosting ATP output."
+ },
+ {
+  "id": 28,
+  "category": "Unit 2: Cells",
+  "topic": "Cell Size & SA:V",
+  "question": "As a cell increases in size, what typically happens to its surface area-to-volume ratio?",
+  "options": [
+   "It increases, making exchange of materials easier",
+   "It decreases, making it harder for the cell to exchange materials efficiently",
+   "It stays exactly the same regardless of size"
+  ],
+  "correct": 1,
+  "explanation": "As cells grow larger, volume increases faster than surface area, decreasing the surface area-to-volume ratio. This limits a cell's ability to exchange nutrients and waste efficiently, constraining cell size."
+ },
+ {
+  "id": 29,
+  "category": "Unit 1: Chemistry of Life",
+  "topic": "Nucleic Acids",
+  "question": "Which base-pairing rule is correct for DNA?",
+  "options": [
+   "Adenine pairs with thymine; cytosine pairs with guanine",
+   "Adenine pairs with cytosine; guanine pairs with thymine",
+   "Adenine pairs with guanine; cytosine pairs with thymine"
+  ],
+  "correct": 0,
+  "explanation": "In DNA, complementary base pairing follows A-T and C-G, each held together by hydrogen bonds between the antiparallel strands of the double helix."
+ },
+ {
+  "id": 30,
+  "category": "Unit 2: Cells",
+  "topic": "Membrane Transport",
+  "question": "Which process allows a cell to take in large particles or macromolecules by folding the plasma membrane inward to form a vesicle?",
+  "options": [
+   "Exocytosis",
+   "Endocytosis",
+   "Simple diffusion"
+  ],
+  "correct": 1,
+  "explanation": "Endocytosis occurs when the plasma membrane folds inward, engulfing external material and pinching off to form a vesicle inside the cell; exocytosis is the reverse process, releasing material from internal vesicles."
+ },
+ {
+  "id": 31,
+  "category": "Unit 2: Cells",
+  "topic": "Membrane Permeability",
+  "question": "Which type of molecule can freely diffuse across the plasma membrane without any transport protein?",
+  "options": [
+   "Ions such as Na+ and K+",
+   "Large polar molecules such as glucose",
+   "Small, nonpolar molecules such as O2 and CO2"
+  ],
+  "correct": 2,
+  "explanation": "Small nonpolar molecules (like O2, CO2, N2) can pass directly through the hydrophobic membrane interior. Large polar molecules and ions require specific transport or channel proteins."
+ },
+ {
+  "id": 32,
+  "category": "Unit 3: Cellular Energetics",
+  "topic": "Cellular Respiration",
+  "question": "Compared to fermentation, aerobic cellular respiration produces much more ATP per glucose molecule mainly because:",
+  "options": [
+   "It skips glycolysis entirely and goes straight to ATP production",
+   "Fermentation uses oxygen while aerobic respiration does not",
+   "It fully oxidizes glucose using the electron transport chain and oxygen as the final electron acceptor"
+  ],
+  "correct": 2,
+  "explanation": "Aerobic respiration carries electrons through the full electron transport chain to oxygen, enabling extensive ATP production via chemiosmosis, while fermentation only relies on the more limited ATP yield of glycolysis."
+ },
+ {
+  "id": 33,
+  "category": "Unit 4: Cell Communication & Cell Cycle",
+  "topic": "Cell Cycle",
+  "question": "During which phase of interphase does DNA replication occur?",
+  "options": [
+   "G1 phase",
+   "G2 phase",
+   "S phase"
+  ],
+  "correct": 2,
+  "explanation": "DNA replication (converting each chromosome into two sister chromatids) occurs specifically during the synthesis (S) phase of interphase, between the G1 and G2 phases."
+ },
+ {
+  "id": 34,
+  "category": "Unit 1: Chemistry of Life",
+  "topic": "Proteins",
+  "question": "A single amino acid monomer is composed of a central carbon bonded to which four groups?",
+  "options": [
+   "Two fatty acid tails and a glycerol backbone",
+   "A hydrogen atom, a carboxyl group, an amine group, and a variable R group",
+   "A phosphate group, a sugar, a nitrogenous base, and a hydroxyl group"
+  ],
+  "correct": 1,
+  "explanation": "Amino acids share a common core structure: a central (alpha) carbon bonded to a hydrogen, a carboxyl group (-COOH), an amine group (-NH2), and a variable side chain (R group) that determines the amino acid's unique chemical properties."
+ },
+ {
+  "id": 35,
+  "category": "Unit 1: Chemistry of Life",
+  "topic": "Lipids",
+  "question": "A fatty acid chain with one or more double bonds between carbon atoms is described as:",
+  "options": [
+   "Saturated, and the chain is perfectly straight",
+   "Unsaturated, and the chain is kinked at the double bond",
+   "Polar and hydrophilic"
+  ],
+  "correct": 1,
+  "explanation": "Unsaturated fatty acids contain at least one C=C double bond, which creates a kink/bend in the carbon chain; this is why unsaturated fats tend to be liquid (oils) at room temperature."
+ },
+ {
+  "id": 36,
+  "category": "Unit 1: Chemistry of Life",
+  "topic": "Carbohydrates",
+  "question": "Cellulose, a major structural polysaccharide in plant cell walls, is built from repeating units of which monomer?",
+  "options": [
+   "Glucose",
+   "Amino acids",
+   "Fructose only, never glucose"
+  ],
+  "correct": 0,
+  "explanation": "Cellulose is a polysaccharide made of glucose monomers linked together, though the particular bonding pattern makes it structurally different from starch or glycogen (also glucose polymers)."
+ },
+ {
+  "id": 37,
+  "category": "Unit 4: Cell Communication & Cell Cycle",
+  "topic": "Signal Transduction Outcomes",
+  "question": "If a mutation occurs in any component of a signal transduction pathway (receptor, relay protein, etc.), what is the likely consequence?",
+  "options": [
+   "It automatically repairs itself without any lasting effect",
+   "It can alter downstream components and change the resulting cellular response",
+   "It has no effect, because only the original ligand matters"
+  ],
+  "correct": 1,
+  "explanation": "Because components of a signal transduction pathway act sequentially, a mutation in any one part (e.g., the receptor) can disrupt the signal and alter how downstream components — and ultimately the cell's response — are affected."
+ },
+ {
+  "id": 38,
+  "category": "Unit 2: Cells",
+  "topic": "Tonicity & Osmoregulation",
+  "question": "Contractile vacuoles in freshwater protists function to:",
+  "options": [
+   "Pump out excess water that enters the cell by osmosis, maintaining water balance",
+   "Synthesize ATP for the cell",
+   "Store genetic material for reproduction"
+  ],
+  "correct": 0,
+  "explanation": "Freshwater protists live in a hypotonic environment, so water constantly enters by osmosis. Contractile vacuoles collect and expel this excess water, preventing the cell from bursting."
+ },
+ {
+  "id": 39,
+  "category": "Unit 2: Cells",
+  "topic": "Tonicity & Osmoregulation",
+  "question": "The central vacuole in plant cells helps maintain turgor pressure by:",
+  "options": [
+   "Pumping water completely out of the cell at all times",
+   "Converting water directly into glucose",
+   "Storing water, which pushes against the cell wall to keep the cell rigid"
+  ],
+  "correct": 2,
+  "explanation": "The large central vacuole stores water and maintains internal pressure (turgor) against the rigid cell wall, keeping plant cells firm; loss of turgor pressure causes wilting."
+ },
+ {
+  "id": 40,
+  "category": "Unit 5: DNA & Heredity",
+  "topic": "Mendelian Genetics",
+  "question": "An organism that is heterozygous for a particular gene has:",
+  "options": [
+   "No alleles at all for that gene",
+   "Two different alleles for that gene",
+   "Two identical alleles for that gene"
+  ],
+  "correct": 1,
+  "explanation": "Heterozygous describes an organism with two different alleles for a given gene (e.g., Aa), while homozygous describes an organism with two identical alleles (AA or aa)."
+ },
+ {
+  "id": 41,
+  "category": "Unit 4: Cell Communication & Cell Cycle",
+  "topic": "Mitosis",
+  "question": "During metaphase of mitosis, what is the key event taking place?",
+  "options": [
+   "Spindle fibers align chromosomes along the equator (metaphase plate) of the cell",
+   "Sister chromatids separate and move toward opposite poles",
+   "A new nuclear envelope forms around each set of chromosomes"
+  ],
+  "correct": 0,
+  "explanation": "Metaphase is characterized by the alignment of duplicated chromosomes along the cell's equatorial plane (metaphase plate), attached to spindle fibers from both poles."
+ },
+ {
+  "id": 42,
+  "category": "Unit 4: Cell Communication & Cell Cycle",
+  "topic": "Signal Transduction",
+  "question": "Ligand-gated channels differ from typical receptor proteins involved in signal transduction in that they:",
+  "options": [
+   "Are found exclusively in the nucleus",
+   "Never interact with any ligand at all",
+   "Open or close directly in response to ligand binding, rather than initiating a separate downstream cascade"
+  ],
+  "correct": 2,
+  "explanation": "Ligand-gated channels are a type of receptor where ligand binding directly causes the channel to open or close, allowing ions or molecules through, rather than purely triggering an intracellular signaling cascade."
+ },
+ {
+  "id": 43,
+  "category": "Unit 5: DNA & Heredity",
+  "topic": "DNA/RNA Structure",
+  "question": "Which base-pairing relationship is conserved through evolution across DNA and RNA molecules?",
+  "options": [
+   "Adenine pairs with cytosine; guanine pairs with thymine or uracil",
+   "All four bases can pair randomly with one another",
+   "Adenine pairs with thymine (in DNA) or uracil (in RNA); cytosine pairs with guanine"
+  ],
+  "correct": 2,
+  "explanation": "The complementary base-pairing rules (A-T/A-U and C-G) are highly conserved across DNA and RNA in all domains of life, reflecting the shared evolutionary origin of nucleic acid-based heredity."
+ },
+ {
+  "id": 44,
+  "category": "Unit 2: Cells",
+  "topic": "Membrane Permeability",
+  "question": "Which statement about ion movement across the plasma membrane is correct?",
+  "options": [
+   "Ions freely diffuse across the membrane just like O2 and CO2",
+   "Ions require embedded channel or transport proteins to cross the hydrophobic membrane interior",
+   "Ions can only move across the membrane during cell division"
+  ],
+  "correct": 1,
+  "explanation": "Because ions are charged, they cannot pass through the nonpolar interior of the membrane on their own; they require specific channel or transport proteins to cross."
+ },
+ {
+  "id": 45,
+  "category": "Unit 3: Cellular Energetics",
+  "topic": "Enzymes",
+  "question": "If the concentration of substrate is very high and there is a fixed amount of enzyme, what limits the reaction rate?",
+  "options": [
+   "Reaction rate will decrease indefinitely as substrate increases",
+   "The substrate will never bind to the enzyme at high concentrations",
+   "The number of available active sites on the enzyme becomes the limiting factor (enzyme saturation)"
+  ],
+  "correct": 2,
+  "explanation": "At high substrate concentrations, all enzyme active sites become occupied (saturated), so the reaction rate plateaus since there is no more free enzyme available to bind additional substrate."
+ },
+ {
+  "id": 46,
+  "category": "Unit 1: Chemistry of Life",
+  "topic": "Proteins",
+  "question": "Changing a single amino acid in a protein's primary structure has the potential to:",
+  "options": [
+   "Have no possible effect on the protein, since only secondary structure matters",
+   "Alter the protein's folding and function, since primary structure determines higher-order structure",
+   "Only affect carbohydrates associated with the protein, never the protein itself"
+  ],
+  "correct": 1,
+  "explanation": "Because each level of protein structure builds on the primary sequence, a single amino acid substitution can change folding patterns (e.g., sickle-cell hemoglobin), potentially altering or destroying protein function."
+ },
+ {
+  "id": 47,
+  "category": "Unit 4: Cell Communication & Cell Cycle",
+  "topic": "Mitosis",
+  "question": "Cytokinesis differs between animal and plant cells in that:",
+  "options": [
+   "Neither animal nor plant cells undergo any physical division of the cytoplasm",
+   "Animal cells form a cleavage furrow, while plant cells form a cell plate",
+   "Animal cells form a cell plate, while plant cells form a cleavage furrow"
+  ],
+  "correct": 1,
+  "explanation": "Due to differences in cell structure (notably the plant cell wall), animal cells divide their cytoplasm by pinching inward at a cleavage furrow, while plant cells build a new cell plate that develops into a dividing cell wall."
+ },
+ {
+  "id": 48,
+  "category": "Unit 1: Chemistry of Life",
+  "topic": "Water & Hydrogen Bonding",
+  "question": "Hydrogen bonds in water form specifically because of:",
+  "options": [
+   "Ionic bonds between separate water molecules",
+   "The polarity of water, with oxygen holding a partial negative charge and hydrogen a partial positive charge",
+   "Water molecules sharing electrons equally with no partial charges"
+  ],
+  "correct": 1,
+  "explanation": "Oxygen is more electronegative than hydrogen, creating partial charges within each water molecule. These partial charges allow adjacent water molecules to form hydrogen bonds with one another."
+ },
+ {
+  "id": 49,
+  "category": "Unit 1: Chemistry of Life",
+  "topic": "Macromolecule Reactions",
+  "question": "During dehydration synthesis, how are two monomers joined together?",
+  "options": [
+   "A water molecule is added to break a covalent bond between the monomers",
+   "An ionic bond forms after both monomers lose an electron",
+   "A water molecule is removed as a covalent bond forms between the monomers"
+  ],
+  "correct": 2,
+  "explanation": "Dehydration synthesis builds polymers: one monomer gives up a hydroxyl group and the other gives up a hydrogen, together forming a water molecule as a new covalent bond links the monomers."
+ },
+ {
+  "id": 50,
+  "category": "Unit 4: Cell Communication & Cell Cycle",
+  "topic": "Signal Transduction",
+  "question": "Phosphorylation cascades within a signal transduction pathway primarily function to:",
+  "options": [
+   "Permanently destroy the original ligand",
+   "Transmit and amplify the signal from the receptor to downstream cellular targets",
+   "Convert the receptor into a different type of molecule entirely"
+  ],
+  "correct": 1,
+  "explanation": "A phosphorylation cascade involves a chain of proteins activating one another (often via kinases adding phosphate groups), amplifying and relaying the signal from the receptor to the eventual cellular response."
+ },
+ {
+  "id": 51,
+  "category": "Unit 1: Chemistry of Life",
+  "topic": "Elements of Life",
+  "question": "Which element is required to build nucleic acids and phospholipids, but is NOT a core component of carbohydrates?",
+  "options": [
+   "Hydrogen",
+   "Carbon",
+   "Phosphorus"
+  ],
+  "correct": 2,
+  "explanation": "Phosphorus is found in the phosphate groups of nucleotides (nucleic acids) and phospholipids, but carbohydrates are built only from carbon, hydrogen, and oxygen."
+ },
+ {
+  "id": 52,
+  "category": "Unit 4: Cell Communication & Cell Cycle",
+  "topic": "Signal Transduction",
+  "question": "In a signal transduction pathway, what is the first event that must occur before any downstream response can happen?",
+  "options": [
+   "A signaling molecule (ligand) must bind to its specific receptor protein",
+   "ATP must be completely depleted in the cell",
+   "The cell's entire genome must be transcribed"
+  ],
+  "correct": 0,
+  "explanation": "Signal transduction begins when a ligand (such as a hormone or small molecule) binds specifically to a receptor protein, triggering a shape change that initiates the rest of the pathway."
+ },
+ {
+  "id": 53,
+  "category": "Unit 2: Cells",
+  "topic": "Endomembrane System",
+  "question": "Which of the following is true regarding plant versus animal cell vacuoles?",
+  "options": [
+   "Plant cells typically have one large central vacuole that maintains turgor pressure, while animal cells have several smaller vacuoles",
+   "Vacuoles function identically and are the same size in both plant and animal cells",
+   "Animal cells have one giant vacuole, while plant cells lack vacuoles entirely"
+  ],
+  "correct": 0,
+  "explanation": "Plant cells generally possess a large central vacuole important for turgor pressure and storage, while animal cells have multiple smaller vacuoles used for general storage."
+ },
+ {
+  "id": 54,
+  "category": "Unit 2: Cells",
+  "topic": "Tonicity & Osmoregulation",
+  "question": "If a cell is placed in a hypertonic solution relative to its cytoplasm, what will happen to the cell?",
+  "options": [
+   "No net movement of water will occur",
+   "Water will move out of the cell, causing it to shrink",
+   "Water will move into the cell, causing it to swell or lyse"
+  ],
+  "correct": 1,
+  "explanation": "In a hypertonic environment (higher solute concentration outside), water moves by osmosis out of the cell toward the region of lower water potential, causing the cell to shrink."
+ },
+ {
+  "id": 55,
+  "category": "Unit 1: Chemistry of Life",
+  "topic": "Proteins",
+  "question": "Alpha-helices and beta-pleated sheets are examples of which level of protein structure?",
+  "options": [
+   "Quaternary structure, formed by multiple polypeptide chains",
+   "Secondary structure, stabilized by hydrogen bonds along the polypeptide backbone",
+   "Primary structure, determined by amino acid sequence alone"
+  ],
+  "correct": 1,
+  "explanation": "Secondary structure arises from hydrogen bonding between atoms in the polypeptide backbone (not the R groups), producing repeating patterns like alpha-helices and beta-pleated sheets."
+ },
+ {
+  "id": 56,
+  "category": "Unit 4: Cell Communication & Cell Cycle",
+  "topic": "Signal Transduction",
+  "question": "Where might a receptor protein for a signaling molecule be located on or in a target cell?",
+  "options": [
+   "On the cell surface, in the cytoplasm, or in the nucleus",
+   "Only ever on the outer cell surface",
+   "Only ever embedded within mitochondria"
+  ],
+  "correct": 0,
+  "explanation": "Depending on the type of ligand (e.g., whether it is hydrophilic or can cross the membrane), receptor proteins can be located on the cell surface, free in the cytoplasm, or even in the nucleus."
+ },
+ {
+  "id": 57,
+  "category": "Unit 3: Cellular Energetics",
+  "topic": "Environmental Effects on Enzymes",
+  "question": "A noncompetitive inhibitor reduces enzyme activity by:",
+  "options": [
+   "Increasing the concentration of available substrate",
+   "Binding to an allosteric site, changing the enzyme's shape and reducing its activity",
+   "Binding directly in the active site to block the substrate"
+  ],
+  "correct": 1,
+  "explanation": "Noncompetitive inhibitors bind to a location other than the active site (the allosteric site), altering the enzyme's overall shape in a way that decreases its catalytic efficiency, without directly blocking the active site."
+ },
+ {
+  "id": 58,
+  "category": "Unit 4: Cell Communication & Cell Cycle",
+  "topic": "Cell Communication",
+  "question": "Which of the following is an example of long-distance cell communication using chemical signals?",
+  "options": [
+   "Direct contact between a helper T-cell and an antigen-presenting cell",
+   "Neurotransmitter release across a synaptic cleft",
+   "Insulin traveling through the bloodstream to target cells"
+  ],
+  "correct": 2,
+  "explanation": "Hormones like insulin are released into the bloodstream and travel long distances throughout the body to reach and affect target cells, unlike local regulators (like neurotransmitters) which act over short distances."
+ },
+ {
+  "id": 59,
+  "category": "Unit 4: Cell Communication & Cell Cycle",
+  "topic": "Signal Transduction Outcomes",
+  "question": "Which of the following is a possible outcome of a completed signal transduction pathway within a cell?",
+  "options": [
+   "Complete and permanent loss of the cell's entire genome",
+   "A change in gene expression or induction of programmed cell death (apoptosis)",
+   "Instant conversion of the cell into a different cell type unrelated to the stimulus"
+  ],
+  "correct": 1,
+  "explanation": "Signal transduction pathways can result in a range of cellular responses, including altered gene expression, changes in cell function, or triggering apoptosis."
+ },
+ {
+  "id": 60,
+  "category": "Unit 4: Cell Communication & Cell Cycle",
+  "topic": "Signal Transduction",
+  "question": "A hydrophilic (water-soluble) hormone most likely binds to a receptor located:",
+  "options": [
+   "On the surface of the target cell's plasma membrane",
+   "Inside the nucleus, bound directly to DNA",
+   "Only within the mitochondrial matrix"
+  ],
+  "correct": 0,
+  "explanation": "Hydrophilic signaling molecules cannot easily cross the nonpolar plasma membrane, so their receptors are typically located on the cell surface, triggering an intracellular signal transduction cascade."
+ },
+ {
+  "id": 61,
+  "category": "Unit 3: Cellular Energetics",
+  "topic": "Cellular Energy",
+  "question": "Glycolysis and oxidative phosphorylation are described as 'core metabolic pathways' because they:",
+  "options": [
+   "Were only recently evolved and are unique to humans",
+   "Occur only in multicellular animals",
+   "Are conserved across all three domains of life (Archaea, Bacteria, and Eukarya)"
+  ],
+  "correct": 2,
+  "explanation": "The presence of glycolysis and oxidative phosphorylation across Archaea, Bacteria, and Eukarya strongly suggests these pathways are ancient and conserved, reflecting their fundamental importance and common ancestry across life."
+ },
+ {
+  "id": 62,
+  "category": "Unit 4: Cell Communication & Cell Cycle",
+  "topic": "Cell Cycle Regulation",
+  "question": "Cyclins and cyclin-dependent kinases (CDKs) work together to:",
+  "options": [
+   "Directly synthesize new DNA nucleotides",
+   "Break down the plasma membrane during cytokinesis",
+   "Regulate progression of the cell through the different phases of the cell cycle"
+  ],
+  "correct": 2,
+  "explanation": "Cyclins bind to and activate cyclin-dependent kinases (CDKs); fluctuating levels of different cyclins control the timing and progression of cell cycle phases and checkpoints."
+ },
+ {
+  "id": 63,
+  "category": "Unit 5: DNA & Heredity",
+  "topic": "Meiosis & Genetic Diversity",
+  "question": "Nondisjunction during meiosis refers to:",
+  "options": [
+   "The normal, correct separation of chromosomes during anaphase",
+   "A type of DNA repair mechanism that fixes replication errors",
+   "The failure of homologous chromosomes or sister chromatids to separate properly, resulting in gametes with an abnormal chromosome number"
+  ],
+  "correct": 2,
+  "explanation": "Nondisjunction occurs when chromosomes fail to separate correctly during meiosis I or II, leading to gametes that have too many or too few chromosomes (aneuploidy) once fertilized."
+ },
+ {
+  "id": 64,
+  "category": "Unit 2: Cells",
+  "topic": "Mitochondria & Chloroplasts",
+  "question": "Which organelle, found in photosynthetic cells, contains its own double membrane and is the site of photosynthesis?",
+  "options": [
+   "Golgi complex",
+   "Chloroplast",
+   "Lysosome"
+  ],
+  "correct": 1,
+  "explanation": "Chloroplasts, found in plants and photosynthetic algae, have a double membrane and are the site where photosynthesis captures light energy to produce sugars."
+ },
+ {
+  "id": 65,
+  "category": "Unit 3: Cellular Energetics",
+  "topic": "Cellular Respiration",
+  "question": "What process directly couples the proton gradient across the inner mitochondrial membrane to ATP synthesis?",
+  "options": [
+   "Glycolysis occurring in the mitochondrial matrix",
+   "The Calvin cycle in the chloroplast stroma",
+   "Chemiosmosis, as protons flow through ATP synthase"
+  ],
+  "correct": 2,
+  "explanation": "Chemiosmosis is the process where the potential energy of a proton gradient (built up by the electron transport chain) is used to produce ATP as protons flow down their gradient through ATP synthase."
+ },
+ {
+  "id": 66,
+  "category": "Unit 2: Cells",
+  "topic": "Endomembrane System",
+  "question": "Transport vesicles play which role within the endomembrane system?",
+  "options": [
+   "They shuttle proteins and lipids between organelles such as the ER, Golgi complex, and plasma membrane",
+   "They synthesize all of the cell's DNA",
+   "They generate ATP through oxidative phosphorylation"
+  ],
+  "correct": 0,
+  "explanation": "Transport vesicles bud off from one organelle (like the ER) and fuse with another (like the Golgi or plasma membrane), moving proteins, lipids, and other materials through the endomembrane system."
+ },
+ {
+  "id": 67,
+  "category": "Unit 3: Cellular Energetics",
+  "topic": "Cellular Respiration",
+  "question": "Which of the following correctly reflects pH differences within the mitochondrion during active electron transport?",
+  "options": [
+   "pH is always identical on both sides of the inner membrane",
+   "The mitochondrial matrix has a lower pH than the intermembrane space",
+   "The mitochondrial matrix has a higher pH than the intermembrane space"
+  ],
+  "correct": 2,
+  "explanation": "As protons are pumped out of the matrix into the intermembrane space during electron transport, the matrix becomes less acidic (higher pH), while the intermembrane space becomes more acidic (lower pH, more H+)."
+ },
+ {
+  "id": 68,
+  "category": "Unit 5: DNA & Heredity",
+  "topic": "Non-Mendelian Genetics",
+  "question": "Genes located close together on the same chromosome are said to be 'genetically linked' because they:",
+  "options": [
+   "Can never be separated by any mechanism, including crossing over",
+   "Are always located on different chromosomes",
+   "Tend to be inherited together more often than predicted by independent assortment, since crossing over between them is less frequent"
+  ],
+  "correct": 2,
+  "explanation": "Linked genes, being physically close on the same chromosome, are less likely to be separated by crossing over, so they tend to be inherited together more often than genes that assort independently."
+ },
+ {
+  "id": 69,
+  "category": "Unit 3: Cellular Energetics",
+  "topic": "Cellular Respiration",
+  "question": "Which best describes the overall relationship between glycolysis, the Krebs cycle, and the electron transport chain in aerobic respiration?",
+  "options": [
+   "These three processes occur completely independently with no molecules shared between them",
+   "Glycolysis and the Krebs cycle generate electron carriers (NADH, FADH2) that feed electrons into the electron transport chain, which then drives ATP synthesis via chemiosmosis",
+   "The electron transport chain occurs first and produces the glucose used by glycolysis"
+  ],
+  "correct": 1,
+  "explanation": "Aerobic respiration is a connected, sequential pathway: glycolysis and the Krebs cycle extract energy from glucose and load electrons onto NADH/FADH2, which then donate those electrons to the electron transport chain, powering ATP synthesis through chemiosmosis."
+ },
+ {
+  "id": 70,
+  "category": "Unit 3: Cellular Energetics",
+  "topic": "Cellular Energy",
+  "question": "Which of the following best reflects how living systems avoid violating the second law of thermodynamics?",
+  "options": [
+   "Living systems are completely closed and never exchange energy with their surroundings",
+   "Organisms maintain internal order by continuously taking in and using energy from their environment, releasing heat/entropy outward",
+   "Organisms create energy from nothing to maintain their highly ordered structures"
+  ],
+  "correct": 1,
+  "explanation": "Living organisms are highly ordered (low entropy) systems, which seems to defy the tendency toward disorder (2nd law). This is resolved because organisms constantly input energy from outside and release heat, increasing the entropy of their surroundings."
+ },
+ {
+  "id": 71,
+  "category": "Unit 3: Cellular Energetics",
+  "topic": "Cellular Respiration",
+  "question": "Glycolysis takes place in which part of the cell, and produces which immediate net products?",
+  "options": [
+   "In the thylakoid membrane; produces oxygen gas",
+   "In the mitochondrial matrix; produces CO2 and water directly",
+   "In the cytosol; produces a net gain of ATP and NADH, plus pyruvate"
+  ],
+  "correct": 2,
+  "explanation": "Glycolysis occurs in the cytosol (outside the mitochondria) and breaks down glucose into pyruvate, with a net production of ATP (from substrate-level phosphorylation) and NADH."
+ },
+ {
+  "id": 72,
+  "category": "Unit 5: DNA & Heredity",
+  "topic": "Mendelian Genetics",
+  "question": "A pedigree chart is primarily used to:",
+  "options": [
+   "Directly observe chromosomes under a microscope during metaphase",
+   "Track the inheritance of a particular genotype or phenotype across multiple generations of a family",
+   "Measure the exact distance between two genes on a chromosome"
+  ],
+  "correct": 1,
+  "explanation": "A pedigree is a diagram showing the occurrence and appearance (phenotypes) of a particular genetic trait across generations, helping determine patterns of inheritance such as dominant, recessive, or sex-linked."
+ },
+ {
+  "id": 73,
+  "category": "Unit 5: DNA & Heredity",
+  "topic": "Non-Mendelian Genetics",
+  "question": "In most animals, mitochondrial DNA and its associated traits are inherited:",
+  "options": [
+   "Paternally, since mitochondria are transmitted only through sperm",
+   "Maternally, since mitochondria are transmitted through the egg and not the sperm",
+   "Equally from both parents, following simple Mendelian rules"
+  ],
+  "correct": 1,
+  "explanation": "Mitochondria (and their DNA) are passed down almost exclusively through the egg cell, meaning mitochondrial traits are inherited maternally and do not follow standard Mendelian nuclear inheritance patterns."
+ },
+ {
+  "id": 74,
+  "category": "Unit 3: Cellular Energetics",
+  "topic": "Enzymes",
+  "question": "Enzymes are best classified chemically as which type of molecule?",
+  "options": [
+   "Proteins",
+   "Carbohydrates",
+   "Lipids"
+  ],
+  "correct": 0,
+  "explanation": "The vast majority of enzymes are proteins, folded into specific three-dimensional shapes that create active sites capable of binding and catalyzing reactions with specific substrates."
+ },
+ {
+  "id": 75,
+  "category": "Unit 5: DNA & Heredity",
+  "topic": "Meiosis",
+  "question": "During anaphase I of meiosis, what specifically separates and moves toward opposite poles?",
+  "options": [
+   "Sister chromatids (while homologous chromosomes remain attached)",
+   "Homologous chromosomes (while sister chromatids remain attached)",
+   "Individual nucleotides within each chromosome"
+  ],
+  "correct": 1,
+  "explanation": "Anaphase I is distinct from mitotic anaphase: homologous chromosome pairs separate, with sister chromatids remaining joined, reducing the chromosome number from diploid to haploid by the end of meiosis I."
+ },
+ {
+  "id": 76,
+  "category": "Unit 5: DNA & Heredity",
+  "topic": "DNA Replication",
+  "question": "What is the function of DNA ligase during DNA replication?",
+  "options": [
+   "It joins together the Okazaki fragments on the lagging strand into one continuous strand",
+   "It directly adds new nucleotides to extend the leading strand",
+   "It unwinds the double helix at the replication fork"
+  ],
+  "correct": 0,
+  "explanation": "After Okazaki fragments are synthesized discontinuously on the lagging strand, DNA ligase seals the gaps between them, creating one continuous, intact daughter strand."
+ },
+ {
+  "id": 77,
+  "category": "Unit 5: DNA & Heredity",
+  "topic": "Meiosis & Genetic Diversity",
+  "question": "Independent assortment of chromosomes during meiosis I contributes to genetic diversity because:",
+  "options": [
+   "Independent assortment only affects mitochondrial DNA, not nuclear DNA",
+   "All maternal chromosomes always end up in the same gamete together",
+   "Homologous chromosome pairs are randomly arranged at the metaphase plate, so maternal and paternal chromosomes are distributed into gametes in many different combinations"
+  ],
+  "correct": 2,
+  "explanation": "During metaphase I, each homologous pair aligns randomly relative to other pairs, so each gamete ends up with a random mix of maternal and paternal chromosomes — vastly increasing potential genetic combinations."
+ },
+ {
+  "id": 78,
+  "category": "Unit 5: DNA & Heredity",
+  "topic": "DNA Replication",
+  "question": "Why does DNA polymerase require an RNA primer to begin synthesizing a new DNA strand?",
+  "options": [
+   "DNA polymerase can synthesize DNA in either the 5' to 3' or 3' to 5' direction without restriction",
+   "DNA polymerase can only add nucleotides to an existing 3' end; it cannot start a new strand from scratch",
+   "RNA primers are not actually required for DNA replication"
+  ],
+  "correct": 1,
+  "explanation": "DNA polymerase can only extend an existing strand by adding nucleotides to a free 3'-OH group; it cannot initiate synthesis on its own, so a short RNA primer provides the starting point."
+ },
+ {
+  "id": 79,
+  "category": "Unit 1: Chemistry of Life",
+  "topic": "Macromolecule Reactions",
+  "question": "Polymerization of monomers into a polymer, repeated many times, primarily relies on which type of reaction?",
+  "options": [
+   "Hydrolysis",
+   "Dehydration synthesis",
+   "Oxidation of water"
+  ],
+  "correct": 1,
+  "explanation": "Building a polymer from many monomers (polymerization) occurs through repeated dehydration synthesis reactions, each removing a water molecule to form a new covalent bond."
+ },
+ {
+  "id": 80,
+  "category": "Unit 4: Cell Communication & Cell Cycle",
+  "topic": "Cell Communication",
+  "question": "Quorum sensing in bacteria is an example of cell communication using:",
+  "options": [
+   "Long-distance hormonal signaling through the bloodstream",
+   "Local regulators that act on nearby cells",
+   "Direct cell-to-cell physical contact only"
+  ],
+  "correct": 1,
+  "explanation": "Quorum sensing involves bacteria releasing and detecting local chemical signals to coordinate behavior based on population density — a short-distance, local regulator-based form of communication."
+ },
+ {
+  "id": 81,
+  "category": "Unit 1: Chemistry of Life",
+  "topic": "Lipids",
+  "question": "Which of the following best describes the function of cholesterol in animal cell membranes?",
+  "options": [
+   "Acts as the primary energy storage molecule in the cell",
+   "Catalyzes the hydrolysis of membrane phospholipids",
+   "Provides structural stability to the membrane"
+  ],
+  "correct": 2,
+  "explanation": "Cholesterol is a steroid lipid embedded in animal cell membranes that helps regulate membrane fluidity and provides structural stability."
+ },
+ {
+  "id": 82,
+  "category": "Unit 3: Cellular Energetics",
+  "topic": "Environmental Effects on Enzymes",
+  "question": "A competitive inhibitor affects enzyme activity by:",
+  "options": [
+   "Binding only to the allosteric site, changing the enzyme's shape",
+   "Permanently destroying the enzyme's primary structure",
+   "Binding to the enzyme's active site, blocking the substrate from binding"
+  ],
+  "correct": 2,
+  "explanation": "Competitive inhibitors resemble the substrate closely enough to bind (reversibly or irreversibly) directly in the active site, 'competing' with the actual substrate and reducing reaction rate."
+ },
+ {
+  "id": 83,
+  "category": "Unit 3: Cellular Energetics",
+  "topic": "Cellular Respiration",
+  "question": "After glycolysis, pyruvate is transported into the mitochondrion, where it is further oxidized in which pathway?",
+  "options": [
+   "Photophosphorylation",
+   "The Krebs (citric acid) cycle",
+   "The Calvin cycle"
+  ],
+  "correct": 1,
+  "explanation": "Pyruvate produced by glycolysis moves into the mitochondrial matrix, where it is oxidized and feeds into the Krebs (citric acid) cycle, releasing CO2 and generating NADH and FADH2."
+ },
+ {
+  "id": 84,
+  "category": "Unit 1: Chemistry of Life",
+  "topic": "Water & Hydrogen Bonding",
+  "question": "Polar covalent bonds within a water molecule occur between which atoms?",
+  "options": [
+   "Hydrogen and oxygen",
+   "Oxygen and oxygen",
+   "Hydrogen and hydrogen"
+  ],
+  "correct": 0,
+  "explanation": "Water (H2O) has polar covalent bonds between its hydrogen and oxygen atoms, because oxygen is more electronegative and pulls shared electrons closer to itself, creating partial charges."
+ },
+ {
+  "id": 85,
+  "category": "Unit 4: Cell Communication & Cell Cycle",
+  "topic": "Cell Communication",
+  "question": "Which of these is classified as a local regulator used for short-distance cell communication, rather than a long-distance hormone?",
+  "options": [
+   "Thyroid hormone",
+   "Insulin",
+   "Neurotransmitters"
+  ],
+  "correct": 2,
+  "explanation": "Neurotransmitters act over very short distances across a synapse, classifying them as local regulators, while insulin and thyroid hormone are long-distance signals that travel through the bloodstream."
+ },
+ {
+  "id": 86,
+  "category": "Unit 5: DNA & Heredity",
+  "topic": "Meiosis",
+  "question": "Which of the following is a key similarity between mitosis and meiosis?",
+  "options": [
+   "Both processes produce four genetically identical diploid cells",
+   "Both processes always skip the S phase of DNA replication",
+   "Both processes use a spindle apparatus made of microtubules to move chromosomes"
+  ],
+  "correct": 2,
+  "explanation": "Despite differing in their outcomes (genetically identical diploid cells vs. genetically varied haploid cells), both mitosis and meiosis rely on a spindle apparatus to organize and separate chromosomes."
+ },
+ {
+  "id": 87,
+  "category": "Unit 2: Cells",
+  "topic": "Endomembrane System",
+  "question": "Which organelle is responsible for folding, chemically modifying, and packaging proteins for transport out of the cell?",
+  "options": [
+   "Lysosome",
+   "Mitochondria",
+   "Golgi complex"
+  ],
+  "correct": 2,
+  "explanation": "The Golgi complex consists of flattened membrane sacs that modify, sort, and package proteins and lipids (received largely from the ER) into vesicles for transport to their destinations."
+ },
+ {
+  "id": 88,
+  "category": "Unit 5: DNA & Heredity",
+  "topic": "DNA Replication",
+  "question": "Topoisomerase's role during DNA replication is to:",
+  "options": [
+   "Join Okazaki fragments on the lagging strand",
+   "Synthesize new RNA primers",
+   "Relieve supercoiling/tension in the DNA ahead of the replication fork"
+  ],
+  "correct": 2,
+  "explanation": "As helicase unwinds the DNA, tension and supercoiling build up ahead of the replication fork. Topoisomerase relieves this stress by cutting, relaxing, and resealing the DNA strands."
+ },
+ {
+  "id": 89,
+  "category": "Unit 2: Cells",
+  "topic": "Mitochondria & Chloroplasts",
+  "question": "The highly folded inner membrane of the mitochondrion primarily serves to:",
+  "options": [
+   "Decrease surface area to limit metabolic reactions",
+   "House the cell's DNA for replication",
+   "Increase surface area to enable more efficient ATP synthesis"
+  ],
+  "correct": 2,
+  "explanation": "The mitochondrion's inner membrane is folded into cristae, greatly increasing surface area, which allows more electron transport chain complexes and ATP synthase to be packed in, improving ATP production efficiency."
+ },
+ {
+  "id": 90,
+  "category": "Unit 3: Cellular Energetics",
+  "topic": "Cellular Respiration",
+  "question": "Fermentation allows glycolysis to continue in the absence of oxygen primarily by:",
+  "options": [
+   "Directly producing large quantities of ATP via the electron transport chain",
+   "Regenerating NAD+ from NADH so glycolysis can continue, producing byproducts like lactic acid or ethanol",
+   "Using oxygen as an alternative terminal electron acceptor"
+  ],
+  "correct": 1,
+  "explanation": "Without oxygen, the electron transport chain stalls, and NADH cannot be reoxidized to NAD+. Fermentation regenerates NAD+ (producing lactic acid or alcohol and CO2 as byproducts) so that glycolysis can continue producing a small amount of ATP."
+ },
+ {
+  "id": 91,
+  "category": "Unit 5: DNA & Heredity",
+  "topic": "Non-Mendelian Genetics",
+  "question": "Incomplete dominance results in a heterozygous phenotype that:",
+  "options": [
+   "Is identical to the recessive homozygous phenotype",
+   "Is a blend of the dominant and recessive phenotypes, distinct from either homozygous phenotype",
+   "Is identical to the dominant homozygous phenotype"
+  ],
+  "correct": 1,
+  "explanation": "With incomplete dominance, neither allele fully masks the other, so the heterozygote displays an intermediate or blended phenotype (e.g., pink flowers from red and white parents), unlike simple dominant/recessive inheritance."
+ },
+ {
+  "id": 92,
+  "category": "Unit 1: Chemistry of Life",
+  "topic": "Nucleic Acids",
+  "question": "The two strands of a DNA double helix are described as 'antiparallel.' What does this mean?",
+  "options": [
+   "The two strands run in opposite directions (one 5' to 3', the other 3' to 5')",
+   "The two strands are chemically identical and run in the same direction",
+   "The two strands are held together only by covalent bonds, not hydrogen bonds"
+  ],
+  "correct": 0,
+  "explanation": "Antiparallel means the two DNA strands are oriented in opposite directions relative to each other, which is essential for correct base pairing and replication machinery function."
+ },
+ {
+  "id": 93,
+  "category": "Unit 2: Cells",
+  "topic": "Plasma Membrane",
+  "question": "In the fluid mosaic model, why is the membrane described as 'fluid'?",
+  "options": [
+   "All membrane components are permanently fixed and never move",
+   "Phospholipids and proteins are not fixed in place and can move laterally within the membrane",
+   "The membrane is literally in a liquid state of matter unrelated to molecular movement"
+  ],
+  "correct": 1,
+  "explanation": "The membrane is 'fluid' because its phospholipids and many embedded proteins are not static — they can move laterally within the bilayer, giving the membrane a dynamic, flexible quality."
+ },
+ {
+  "id": 94,
+  "category": "Unit 3: Cellular Energetics",
+  "topic": "Photosynthesis",
+  "question": "Photosystems I and II are connected by:",
+  "options": [
+   "A direct physical fusion into one single protein",
+   "The Calvin cycle enzymes in the stroma",
+   "An electron transport chain embedded in the thylakoid membrane"
+  ],
+  "correct": 2,
+  "explanation": "Electrons flow from photosystem II through an electron transport chain in the thylakoid membrane to photosystem I, where they are eventually used to reduce NADP+ to NADPH."
+ },
+ {
+  "id": 95,
+  "category": "Unit 5: DNA & Heredity",
+  "topic": "Non-Mendelian Genetics",
+  "question": "In plants, chloroplast and mitochondria-determined traits are typically inherited through which parental structure?",
+  "options": [
+   "The ovule (maternal), since chloroplasts and mitochondria are transmitted this way and not through pollen",
+   "Equally through both pollen and ovule",
+   "The pollen (paternal) exclusively"
+  ],
+  "correct": 0,
+  "explanation": "Similar to animal mitochondrial inheritance, in plants, chloroplasts and mitochondria are transmitted through the ovule (maternal line) and not through pollen, making these organelle-based traits maternally inherited."
+ },
+ {
+  "id": 96,
+  "category": "Unit 5: DNA & Heredity",
+  "topic": "Meiosis",
+  "question": "Synapsis during prophase I refers to:",
+  "options": [
+   "The breakdown of the nuclear envelope only in meiosis II",
+   "The pairing of homologous chromosomes closely together",
+   "The separation of sister chromatids"
+  ],
+  "correct": 1,
+  "explanation": "Synapsis is the close pairing of homologous chromosomes during prophase I, forming a structure called a tetrad/bivalent, which allows crossing over to occur between non-sister chromatids."
+ },
+ {
+  "id": 97,
+  "category": "Unit 3: Cellular Energetics",
+  "topic": "Cellular Respiration",
+  "question": "The electrons extracted during glycolysis and the Krebs cycle are carried to the electron transport chain primarily by which two molecules?",
+  "options": [
+   "ATP and ADP",
+   "NADH and FADH2",
+   "Chlorophyll and NADP+"
+  ],
+  "correct": 1,
+  "explanation": "NADH and FADH2 act as electron carriers, picking up high-energy electrons released during glycolysis and the Krebs cycle and delivering them to the electron transport chain in the inner mitochondrial membrane."
+ },
+ {
+  "id": 98,
+  "category": "Unit 4: Cell Communication & Cell Cycle",
+  "topic": "Cell Cycle Regulation",
+  "question": "Internal checkpoints in the cell cycle primarily function to:",
+  "options": [
+   "Permanently prevent all cells from ever dividing",
+   "Monitor conditions (such as DNA integrity) before allowing the cycle to progress to the next phase",
+   "Immediately trigger cell division regardless of internal cell conditions"
+  ],
+  "correct": 1,
+  "explanation": "Checkpoints act as internal 'quality control' points (e.g., at G1/S and G2/M transitions) that verify conditions like DNA integrity are appropriate before the cell is allowed to proceed further in the cycle."
+ },
+ {
+  "id": 99,
+  "category": "Unit 3: Cellular Energetics",
+  "topic": "Environmental Effects on Enzymes",
+  "question": "If an enzyme is exposed to extreme pH far outside its optimal range, which outcome is most likely?",
+  "options": [
+   "The enzyme's hydrogen bonds are disrupted, altering its shape and reducing or eliminating its catalytic activity",
+   "The substrate will permanently bond to the enzyme forever",
+   "The enzyme's activity will increase indefinitely with no limit"
+  ],
+  "correct": 0,
+  "explanation": "Extreme pH disrupts the hydrogen bonding and ionic interactions that maintain an enzyme's three-dimensional shape, which can denature the enzyme and impair or destroy its function."
+ },
+ {
+  "id": 100,
+  "category": "Unit 5: DNA & Heredity",
+  "topic": "Meiosis & Genetic Diversity",
+  "question": "Crossing over during prophase I primarily contributes to genetic diversity by:",
+  "options": [
+   "Exchanging genetic material between non-sister chromatids of homologous chromosomes, creating new allele combinations",
+   "Duplicating the entire genome an extra time",
+   "Preventing any genetic recombination from occurring"
+  ],
+  "correct": 0,
+  "explanation": "Crossing over physically swaps segments of DNA between non-sister chromatids of homologous chromosomes, generating new combinations of alleles on each chromosome that did not exist in either parent."
+ },
+ {
+  "id": 101,
+  "category": "Unit 3: Cellular Energetics",
+  "topic": "Enzymes",
+  "question": "For an enzyme-catalyzed reaction to occur efficiently, the substrate must:",
+  "options": [
+   "Have a shape and charge compatible with the enzyme's active site",
+   "Be chemically identical to the enzyme itself",
+   "Be larger than the enzyme in all cases"
+  ],
+  "correct": 0,
+  "explanation": "Enzyme specificity depends on the substrate fitting the active site both in shape and charge distribution, often described using the induced-fit or lock-and-key models."
+ },
+ {
+  "id": 102,
+  "category": "Unit 1: Chemistry of Life",
+  "topic": "Carbohydrates",
+  "question": "Which of the following best describes the structural relationship between glucose and starch?",
+  "options": [
+   "Starch is a single large glucose molecule with extra oxygen atoms",
+   "Glucose is a monomer that, when polymerized, forms the polysaccharide starch",
+   "Glucose and starch are both monomers with no polymer relationship"
+  ],
+  "correct": 1,
+  "explanation": "Glucose (a monosaccharide monomer) is linked via covalent bonds (through dehydration synthesis) into long chains to form starch, a polysaccharide."
+ },
+ {
+  "id": 103,
+  "category": "Unit 5: DNA & Heredity",
+  "topic": "DNA/RNA Structure",
+  "question": "Plasmids are best described as:",
+  "options": [
+   "Protein complexes that package chromosomal DNA",
+   "Linear RNA molecules found only in eukaryotic cells",
+   "Small, circular, double-stranded DNA molecules separate from the main chromosome"
+  ],
+  "correct": 2,
+  "explanation": "Plasmids are small, extra-chromosomal, double-stranded circular DNA molecules found in both prokaryotes and some eukaryotes, often carrying genes that can be advantageous (e.g., antibiotic resistance in bacteria)."
+ },
+ {
+  "id": 104,
+  "category": "Unit 1: Chemistry of Life",
+  "topic": "Proteins",
+  "question": "Which level of protein structure is defined simply by the linear sequence of amino acids?",
+  "options": [
+   "Primary structure",
+   "Tertiary structure",
+   "Secondary structure"
+  ],
+  "correct": 0,
+  "explanation": "Primary structure is just the order of amino acids in the polypeptide chain, determined by the gene sequence. This sequence then dictates how the protein folds into secondary, tertiary, and (if applicable) quaternary structures."
+ },
+ {
+  "id": 105,
+  "category": "Unit 3: Cellular Energetics",
+  "topic": "Enzymes",
+  "question": "Enzymes increase the rate of biological reactions primarily by:",
+  "options": [
+   "Adding additional energy to the reactants",
+   "Permanently changing the products of the reaction",
+   "Lowering the activation energy required for the reaction to proceed"
+  ],
+  "correct": 2,
+  "explanation": "Enzymes are biological catalysts that speed up reactions by lowering the activation energy barrier, without being consumed or permanently altering the products."
+ },
+ {
+  "id": 106,
+  "category": "Unit 3: Cellular Energetics",
+  "topic": "Photosynthesis",
+  "question": "Prokaryotic (cyanobacterial) photosynthesis is historically significant because it:",
+  "options": [
+   "Occurred only after eukaryotic photosynthesis had already evolved",
+   "Produced the oxygenated atmosphere that later photosynthetic eukaryotes rely upon and evolved from",
+   "Never involved any electron transport chains"
+  ],
+  "correct": 1,
+  "explanation": "Ancient cyanobacteria were among the first organisms to perform oxygenic photosynthesis, which over time oxygenated Earth's atmosphere and laid the evolutionary foundation for the chloroplast-based photosynthesis seen in modern eukaryotes."
+ },
+ {
+  "id": 107,
+  "category": "Unit 5: DNA & Heredity",
+  "topic": "Mendelian Genetics",
+  "question": "A Punnett square is a tool primarily used to:",
+  "options": [
+   "Directly sequence an organism's entire genome",
+   "Measure the physical distance between genes on a chromosome",
+   "Predict the possible genotypes and phenotypes of offspring from a given genetic cross"
+  ],
+  "correct": 2,
+  "explanation": "A Punnett square systematically combines possible parental gametes to predict the probability of different genotype and phenotype outcomes in the offspring of a genetic cross."
+ },
+ {
+  "id": 108,
+  "category": "Unit 2: Cells",
+  "topic": "Membrane Permeability",
+  "question": "What is a key function of the cell wall found in plants, fungi, bacteria, and archaea?",
+  "options": [
+   "Actively pumps ions using ATP",
+   "Synthesizes proteins for export",
+   "Provides structural support and protects against osmotic lysis"
+  ],
+  "correct": 2,
+  "explanation": "The cell wall is a rigid structural boundary outside the plasma membrane that provides mechanical support, limits permeability, and protects the cell from bursting (osmotic lysis) in hypotonic environments."
+ },
+ {
+  "id": 109,
+  "category": "Unit 2: Cells",
+  "topic": "Mitochondria & Chloroplasts",
+  "question": "Both mitochondria and chloroplasts are notable for having:",
+  "options": [
+   "A double membrane structure",
+   "A single membrane shared with the Golgi complex",
+   "No membrane at all"
+  ],
+  "correct": 0,
+  "explanation": "Both organelles, consistent with their endosymbiotic origins, are surrounded by two membranes (an outer and inner membrane)."
+ },
+ {
+  "id": 110,
+  "category": "Unit 2: Cells",
+  "topic": "Plasma Membrane",
+  "question": "The Fluid Mosaic Model describes the plasma membrane as composed of which components working together?",
+  "options": [
+   "A solid layer of protein with no lipids present",
+   "A rigid, static wall of only phospholipids with no other molecules",
+   "Phospholipids, embedded proteins, and other molecules like cholesterol and glycoproteins that can move within the membrane"
+  ],
+  "correct": 2,
+  "explanation": "The Fluid Mosaic Model depicts the membrane as a fluid structure where phospholipids, proteins, cholesterol, glycoproteins, and glycolipids are all embedded and able to move laterally within the bilayer."
+ },
+ {
+  "id": 111,
+  "category": "Unit 1: Chemistry of Life",
+  "topic": "Water & Hydrogen Bonding",
+  "question": "Evaporative cooling in sweating mammals is best explained by water's:",
+  "options": [
+   "Ability to form covalent bonds with skin proteins",
+   "Low density as a solid",
+   "High heat of vaporization"
+  ],
+  "correct": 2,
+  "explanation": "Water requires a large input of energy to evaporate (high heat of vaporization). As sweat evaporates, it draws heat energy from the skin, cooling the body."
+ },
+ {
+  "id": 112,
+  "category": "Unit 2: Cells",
+  "topic": "Facilitated Diffusion",
+  "question": "Facilitated diffusion is similar to simple diffusion in that both:",
+  "options": [
+   "Require ATP hydrolysis to proceed",
+   "Only occur for nonpolar gas molecules",
+   "Move substances down their concentration gradient without requiring energy input"
+  ],
+  "correct": 2,
+  "explanation": "Both simple and facilitated diffusion are forms of passive transport — substances move from high to low concentration without energy input. The difference is that facilitated diffusion requires a channel or transport protein, typically for larger or charged molecules."
+ },
+ {
+  "id": 113,
+  "category": "Unit 2: Cells",
+  "topic": "Plasma Membrane",
+  "question": "Glycoproteins and glycolipids found on the outer surface of the plasma membrane primarily function in:",
+  "options": [
+   "Storing the cell's entire genome",
+   "Cell-to-cell recognition and signaling",
+   "Generating ATP for the cell"
+  ],
+  "correct": 1,
+  "explanation": "The carbohydrate chains attached to membrane proteins (glycoproteins) and lipids (glycolipids) project into the extracellular space and play key roles in cell recognition, adhesion, and signaling."
+ },
+ {
+  "id": 114,
+  "category": "Unit 3: Cellular Energetics",
+  "topic": "Photosynthesis",
+  "question": "Where does the Calvin cycle (carbon fixation reactions) of photosynthesis occur?",
+  "options": [
+   "In the thylakoid membrane",
+   "In the intermembrane space of the mitochondria",
+   "In the stroma of the chloroplast"
+  ],
+  "correct": 2,
+  "explanation": "The Calvin cycle takes place in the stroma, the fluid-filled region of the chloroplast outside the thylakoids, using ATP and NADPH generated by the light reactions to fix carbon dioxide into sugars."
+ },
+ {
+  "id": 115,
+  "category": "Unit 1: Chemistry of Life",
+  "topic": "Elements of Life",
+  "question": "Which three elements form the backbone of carbohydrates, proteins, lipids, and nucleic acids?",
+  "options": [
+   "Nitrogen, phosphorus, and sulfur",
+   "Carbon, nitrogen, and phosphorus only",
+   "Carbon, hydrogen, and oxygen"
+  ],
+  "correct": 2,
+  "explanation": "Carbon, hydrogen, and oxygen are the core elements of all four major macromolecule classes; nitrogen, sulfur, and phosphorus play additional roles specific to certain macromolecules."
+ },
+ {
+  "id": 116,
+  "category": "Unit 3: Cellular Energetics",
+  "topic": "Photosynthesis",
+  "question": "During the light reactions, what happens when water molecules are split at photosystem II?",
+  "options": [
+   "Electrons from water replace those lost from photosystem II, and oxygen gas is released as a byproduct",
+   "Water splitting occurs in the stroma, not at the thylakoid membrane",
+   "Water is split to produce glucose directly"
+  ],
+  "correct": 0,
+  "explanation": "Photosystem II loses electrons as it passes them through the electron transport chain. Water is split to replace these lost electrons, releasing O2 gas as a byproduct — the source of atmospheric oxygen from photosynthesis."
+ },
+ {
+  "id": 117,
+  "category": "Unit 4: Cell Communication & Cell Cycle",
+  "topic": "Mitosis",
+  "question": "Which structure is primarily responsible for separating sister chromatids and moving them to opposite poles during mitosis?",
+  "options": [
+   "The mitotic spindle (made of spindle fibers/microtubules)",
+   "Lysosomes",
+   "The Golgi complex"
+  ],
+  "correct": 0,
+  "explanation": "The mitotic spindle, composed of microtubules extending from centrosomes at each pole, attaches to chromosomes and physically pulls sister chromatids apart during anaphase."
+ },
+ {
+  "id": 118,
+  "category": "Unit 4: Cell Communication & Cell Cycle",
+  "topic": "Cell Cycle",
+  "question": "Which sequence correctly lists the phases of interphase in order?",
+  "options": [
+   "G1, S, G2",
+   "S, G1, G2",
+   "G2, G1, S"
+  ],
+  "correct": 0,
+  "explanation": "Interphase proceeds in the order G1 (growth/preparation) → S (DNA synthesis/replication) → G2 (further growth/preparation for mitosis)."
+ },
+ {
+  "id": 119,
+  "category": "Unit 2: Cells",
+  "topic": "Membrane Transport",
+  "question": "Which transport mechanism would a cell use to secrete a large protein hormone to the outside environment?",
+  "options": [
+   "Exocytosis",
+   "Facilitated diffusion through a channel protein",
+   "Simple diffusion through the membrane"
+  ],
+  "correct": 0,
+  "explanation": "Large molecules like protein hormones are too big to cross the membrane directly or through channels; they are packaged into vesicles and released via exocytosis."
+ },
+ {
+  "id": 120,
+  "category": "Unit 3: Cellular Energetics",
+  "topic": "Photosynthesis",
+  "question": "Photosynthesis, overall, uses which three inputs to produce carbohydrates and oxygen?",
+  "options": [
+   "ATP, NADH, and nitrogen gas",
+   "Oxygen, glucose, and heat",
+   "Carbon dioxide, water, and light energy"
+  ],
+  "correct": 2,
+  "explanation": "Photosynthesis is the overall process converting carbon dioxide, water, and light energy into carbohydrates (sugars) and oxygen gas, capturing solar energy into chemical energy."
+ },
+ {
+  "id": 121,
+  "category": "Unit 1: Chemistry of Life",
+  "topic": "Nucleic Acids",
+  "question": "Which of the following is a structural difference between DNA and RNA?",
+  "options": [
+   "DNA uses only ribose sugar; RNA uses only deoxyribose sugar",
+   "DNA contains deoxyribose sugar and thymine; RNA contains ribose sugar and uracil",
+   "DNA is single-stranded; RNA is double-stranded"
+  ],
+  "correct": 1,
+  "explanation": "DNA's sugar is deoxyribose and it uses thymine; RNA's sugar is ribose and it uses uracil (which pairs with adenine) instead of thymine. DNA is typically double-stranded, while RNA is typically single-stranded."
+ },
+ {
+  "id": 122,
+  "category": "Unit 5: DNA & Heredity",
+  "topic": "Non-Mendelian Genetics",
+  "question": "A cross between a red-flowered plant and a white-flowered plant producing all pink-flowered offspring is most consistent with:",
+  "options": [
+   "Incomplete dominance",
+   "Simple Mendelian dominant/recessive inheritance",
+   "Sex-linked inheritance"
+  ],
+  "correct": 0,
+  "explanation": "Because the heterozygous offspring show a blended, intermediate phenotype (pink) rather than fully red or white, this is a classic example of incomplete dominance."
+ },
+ {
+  "id": 123,
+  "category": "Unit 3: Cellular Energetics",
+  "topic": "Photosynthesis",
+  "question": "Why is a high concentration of protons established inside the thylakoid space during the light reactions?",
+  "options": [
+   "Protons are not involved in photosynthesis at all",
+   "Protons are produced directly by the Calvin cycle and diffuse into the thylakoid passively",
+   "Electron transport through the photosystems pumps protons into the thylakoid space, creating an electrochemical gradient used to synthesize ATP"
+  ],
+  "correct": 2,
+  "explanation": "As electrons move through the electron transport chain embedded in the thylakoid membrane, protons are pumped into the thylakoid lumen, creating a concentration gradient. This gradient drives ATP synthesis as protons flow back out through ATP synthase."
+ },
+ {
+  "id": 124,
+  "category": "Unit 5: DNA & Heredity",
+  "topic": "Meiosis",
+  "question": "What is the main biological purpose of meiosis in sexually reproducing organisms?",
+  "options": [
+   "To repair damaged tissue within an organism",
+   "To produce haploid gamete cells from diploid parent cells",
+   "To produce two genetically identical diploid daughter cells"
+  ],
+  "correct": 1,
+  "explanation": "Meiosis reduces the chromosome number by half, producing haploid gametes from diploid cells, so that fertilization can restore the full diploid chromosome number in offspring."
+ },
+ {
+  "id": 125,
+  "category": "Unit 1: Chemistry of Life",
+  "topic": "Lipids",
+  "question": "A phospholipid has a hydrophilic phosphate 'head' and hydrophobic fatty acid 'tails.' In a lipid bilayer, how are these oriented?",
+  "options": [
+   "Hydrophobic tails face the watery environment; hydrophilic heads face each other in the interior",
+   "Hydrophilic heads face the watery environment; hydrophobic tails face each other in the interior",
+   "Both heads and tails face the watery environment on either side"
+  ],
+  "correct": 1,
+  "explanation": "Because the interior of a membrane and the cell's surroundings are both aqueous, phospholipids spontaneously arrange so hydrophilic heads contact water on both sides, and hydrophobic tails cluster together away from water."
+ },
+ {
+  "id": 126,
+  "category": "Unit 5: DNA & Heredity",
+  "topic": "DNA/RNA Structure",
+  "question": "How does the structure of a prokaryotic chromosome typically differ from that of a eukaryotic chromosome?",
+  "options": [
+   "Prokaryotes have no chromosomal DNA at all",
+   "Prokaryotic chromosomes are usually circular, while eukaryotic chromosomes are typically linear and multiple in number",
+   "Prokaryotic chromosomes are linear, while eukaryotic chromosomes are circular"
+  ],
+  "correct": 1,
+  "explanation": "Prokaryotic cells typically have a single circular chromosome, whereas eukaryotic cells have multiple linear chromosomes that are condensed with the help of histone proteins."
+ },
+ {
+  "id": 127,
+  "category": "Unit 1: Chemistry of Life",
+  "topic": "Nucleic Acids",
+  "question": "Guanine is classified as a purine because it has:",
+  "options": [
+   "No ring structure at all",
+   "A single-ring nitrogenous base structure",
+   "A double-ring nitrogenous base structure"
+  ],
+  "correct": 2,
+  "explanation": "Guanine and adenine are purines with a double-ring structure, while cytosine, thymine, and uracil are pyrimidines with a single-ring structure."
+ },
+ {
+  "id": 128,
+  "category": "Unit 2: Cells",
+  "topic": "Origins of Compartmentalization",
+  "question": "The endosymbiotic theory proposes that mitochondria and chloroplasts originated from:",
+  "options": [
+   "Random folding of the eukaryotic plasma membrane with no prokaryotic connection",
+   "Free-living prokaryotic cells that were engulfed by an ancestral host cell and became permanent symbiotic residents",
+   "Viral particles that inserted themselves into the nucleus"
+  ],
+  "correct": 1,
+  "explanation": "Endosymbiotic theory holds that mitochondria and chloroplasts evolved from free-living prokaryotes engulfed by a host cell, eventually forming a mutually beneficial, permanent relationship — supported by evidence like their own DNA and double membranes."
+ },
+ {
+  "id": 129,
+  "category": "Unit 3: Cellular Energetics",
+  "topic": "Photosynthesis",
+  "question": "During the light reactions, what two major energy-carrying molecules are produced to power the Calvin cycle?",
+  "options": [
+   "ATP and FADH2 only",
+   "Glucose and oxygen only",
+   "ATP and NADPH"
+  ],
+  "correct": 2,
+  "explanation": "The light reactions use captured light energy to produce ATP and NADPH, which then provide the energy and reducing power needed to drive carbon fixation in the Calvin cycle."
+ },
+ {
+  "id": 130,
+  "category": "Unit 3: Cellular Energetics",
+  "topic": "Environmental Effects on Enzymes",
+  "question": "Why does increasing temperature (up to a point) increase the rate of an enzyme-catalyzed reaction?",
+  "options": [
+   "Higher temperatures permanently denature the enzyme, which increases its activity",
+   "Higher temperatures increase molecular movement, increasing the frequency of collisions between enzyme and substrate",
+   "Higher temperatures convert the substrate into a different molecule"
+  ],
+  "correct": 1,
+  "explanation": "As temperature rises toward the enzyme's optimum, increased molecular motion leads to more frequent, successful collisions between enzyme and substrate, speeding up the reaction rate — until the temperature gets too high and denatures the enzyme."
+ },
+ {
+  "id": 131,
+  "category": "Unit 2: Cells",
+  "topic": "Active Transport",
+  "question": "Which of the following best distinguishes active transport from facilitated diffusion?",
+  "options": [
+   "Facilitated diffusion always requires more energy than active transport",
+   "Active transport never uses any membrane proteins",
+   "Active transport requires energy (ATP) to move substances against their concentration gradient, while facilitated diffusion does not require energy and moves substances down the gradient"
+  ],
+  "correct": 2,
+  "explanation": "Both processes use membrane proteins, but active transport expends cellular energy (ATP) to move substances against their gradient, while facilitated diffusion is a passive process requiring no energy input."
+ },
+ {
+  "id": 132,
+  "category": "Unit 1: Chemistry of Life",
+  "topic": "Water & Hydrogen Bonding",
+  "question": "Which property allows water to be drawn upward through narrow plant xylem vessels against gravity?",
+  "options": [
+   "Water's nonpolar covalent bonds with oxygen",
+   "Cohesion and adhesion resulting from hydrogen bonding",
+   "The low heat of vaporization of water"
+  ],
+  "correct": 1,
+  "explanation": "Cohesion (water-water hydrogen bonds) and adhesion (water-xylem wall hydrogen bonds) work together to pull water columns upward in capillary action."
+ },
+ {
+  "id": 133,
+  "category": "Unit 2: Cells",
+  "topic": "Tonicity & Osmoregulation",
+  "question": "Water moves across a membrane by osmosis from regions of:",
+  "options": [
+   "High water potential to low water potential",
+   "Low water potential to high water potential",
+   "High solute concentration to low solute concentration"
+  ],
+  "correct": 0,
+  "explanation": "Osmosis is the diffusion of water from high water potential (low solute concentration) to low water potential (high solute concentration), across a selectively permeable membrane."
+ },
+ {
+  "id": 134,
+  "category": "Unit 2: Cells",
+  "topic": "Ribosomes",
+  "question": "Ribosomes are composed of which two components?",
+  "options": [
+   "Phospholipids and cholesterol",
+   "DNA and lipids",
+   "rRNA and protein"
+  ],
+  "correct": 2,
+  "explanation": "Ribosomes are ribonucleoprotein complexes made of ribosomal RNA (rRNA) and protein. They lack a surrounding membrane and are found in all cells, reflecting common ancestry."
+ },
+ {
+  "id": 135,
+  "category": "Unit 4: Cell Communication & Cell Cycle",
+  "topic": "Cell Cycle Regulation",
+  "question": "What is a possible consequence of disruptions to normal cell cycle checkpoints and regulation?",
+  "options": [
+   "Automatic conversion of the cell into a gamete",
+   "An immediate and total halt of all cellular metabolism with no further effects",
+   "Uncontrolled cell division leading to cancer, or programmed cell death (apoptosis)"
+  ],
+  "correct": 2,
+  "explanation": "When checkpoint controls fail (e.g., due to mutations in regulatory genes), cells may divide uncontrollably, potentially forming tumors/cancer, or the cell may instead undergo apoptosis in response to the detected damage."
+ },
+ {
+  "id": 136,
+  "category": "Unit 1: Chemistry of Life",
+  "topic": "Carbohydrates",
+  "question": "Starch, glycogen, and cellulose are all examples of:",
+  "options": [
+   "Nucleic acid polymers",
+   "Polysaccharides built from monosaccharide monomers",
+   "Steroid-based lipids"
+  ],
+  "correct": 1,
+  "explanation": "These three are all polysaccharides — long chains (linear or branched) of monosaccharide monomers connected by covalent bonds."
+ },
+ {
+  "id": 137,
+  "category": "Unit 1: Chemistry of Life",
+  "topic": "Elements of Life",
+  "question": "Sulfur is primarily incorporated into which class of macromolecule in living organisms?",
+  "options": [
+   "Nucleic acids",
+   "Proteins",
+   "Carbohydrates"
+  ],
+  "correct": 1,
+  "explanation": "Sulfur is found in the side chains of certain amino acids (like cysteine and methionine), making it essential for protein structure (e.g., disulfide bridges)."
+ },
+ {
+  "id": 138,
+  "category": "Unit 1: Chemistry of Life",
+  "topic": "Nucleic Acids",
+  "question": "If one strand of DNA reads 5'-ATGC-3', what is the sequence of its complementary strand?",
+  "options": [
+   "3'-TACG-5'",
+   "5'-ATGC-3'",
+   "5'-TACG-3'"
+  ],
+  "correct": 0,
+  "explanation": "Complementary base pairing (A-T, G-C) combined with the antiparallel orientation of DNA strands means the complementary strand reads 3'-TACG-5' (equivalently 5'-GCAT-3')."
+ },
+ {
+  "id": 139,
+  "category": "Unit 2: Cells",
+  "topic": "Membrane Transport",
+  "question": "Exocytosis is the process by which a cell:",
+  "options": [
+   "Engulfs external particles by folding the membrane inward",
+   "Fuses internal vesicles with the plasma membrane to release their contents outside the cell",
+   "Pumps small ions one at a time through channel proteins"
+  ],
+  "correct": 1,
+  "explanation": "During exocytosis, membrane-bound vesicles inside the cell move to and fuse with the plasma membrane, releasing their contents (such as hormones or neurotransmitters) into the extracellular space."
+ },
+ {
+  "id": 140,
+  "category": "Unit 5: DNA & Heredity",
+  "topic": "Mendelian Genetics",
+  "question": "Mendel's law of independent assortment applies specifically to genes that are:",
+  "options": [
+   "Located very close together on the same chromosome",
+   "Located on different (nonhomologous) chromosomes",
+   "Found only in mitochondrial DNA"
+  ],
+  "correct": 1,
+  "explanation": "Independent assortment holds for genes on different chromosomes, which segregate into gametes independently of one another; genes located close together on the same chromosome tend to be inherited together instead (genetic linkage)."
+ },
+ {
+  "id": 141,
+  "category": "Unit 3: Cellular Energetics",
+  "topic": "Cellular Energy",
+  "question": "Why are energy-releasing and energy-requiring cellular processes often described as 'coupled'?",
+  "options": [
+   "They must always occur in completely separate, unrelated cells",
+   "Energy released from one process (like ATP hydrolysis) can be directly used to power another process that requires energy input",
+   "Coupled reactions never involve ATP in any form"
+  ],
+  "correct": 1,
+  "explanation": "Many cellular reactions are coupled, meaning the energy released from an exergonic reaction (such as ATP → ADP + Pi) is harnessed to drive an otherwise unfavorable, energy-requiring (endergonic) reaction."
+ },
+ {
+  "id": 142,
+  "category": "Unit 2: Cells",
+  "topic": "Plasma Membrane",
+  "question": "In an embedded membrane protein, where would you expect to find its hydrophobic (nonpolar) regions?",
+  "options": [
+   "Exposed to the extracellular fluid only",
+   "Within the interior of the membrane, interacting with the fatty acid tails of phospholipids",
+   "Exposed to the aqueous cytosol only"
+  ],
+  "correct": 1,
+  "explanation": "A membrane protein's nonpolar regions are positioned within the hydrophobic interior of the bilayer (interacting with fatty acid tails), while its polar/charged regions face the aqueous cytosol or extracellular fluid."
+ },
+ {
+  "id": 143,
+  "category": "Unit 1: Chemistry of Life",
+  "topic": "Lipids",
+  "question": "What is a key structural and functional difference between fats (triglycerides) and steroids?",
+  "options": [
+   "Fats and steroids have identical structures but different names",
+   "Fats are built from glycerol and fatty acid tails and store energy, while steroids have a four-fused-ring structure and function mainly as hormones",
+   "Fats are hormones and steroids are used for energy storage"
+  ],
+  "correct": 1,
+  "explanation": "Fats consist of a glycerol backbone attached to fatty acid chains and primarily store energy and provide insulation. Steroids have a distinct four-ring carbon skeleton and often function as signaling molecules like hormones."
+ },
+ {
+  "id": 144,
+  "category": "Unit 3: Cellular Energetics",
+  "topic": "Environmental Effects on Enzymes",
+  "question": "Enzyme denaturation occurs when:",
+  "options": [
+   "A competitive inhibitor binds reversibly to the active site",
+   "Changes in temperature, pH, or chemical environment disrupt the protein's structure, impairing its function",
+   "The enzyme successfully binds its substrate at the optimal temperature"
+  ],
+  "correct": 1,
+  "explanation": "Denaturation happens when extreme conditions (like high heat or pH outside the optimal range) disrupt the hydrogen bonds and other interactions maintaining an enzyme's shape, destroying its ability to catalyze reactions."
+ },
+ {
+  "id": 145,
+  "category": "Unit 5: DNA & Heredity",
+  "topic": "Environmental Effects on Phenotype",
+  "question": "Phenotypic plasticity refers to the phenomenon where:",
+  "options": [
+   "Individuals with the same genotype display different phenotypes depending on environmental conditions",
+   "Phenotype is determined entirely by genotype with no environmental influence",
+   "Different genotypes always produce exactly the same phenotype regardless of environment"
+  ],
+  "correct": 0,
+  "explanation": "Phenotypic plasticity describes how a single genotype can produce varying phenotypes depending on environmental factors, demonstrating that phenotype results from both genetic and environmental influences."
+ },
+ {
+  "id": 146,
+  "category": "Unit 4: Cell Communication & Cell Cycle",
+  "topic": "Signal Transduction",
+  "question": "Mating pheromones in yeast triggering mating gene expression illustrate which concept?",
+  "options": [
+   "A chemical signal activating a signal transduction pathway that changes gene expression",
+   "Direct, irreversible cell fusion with no signaling involved",
+   "A purely mechanical, non-chemical form of communication"
+  ],
+  "correct": 0,
+  "explanation": "Yeast mating pheromones act as chemical signals that bind receptors, triggering intracellular signaling pathways that ultimately alter gene expression to initiate mating-related behaviors."
+ },
+ {
+  "id": 147,
+  "category": "Unit 3: Cellular Energetics",
+  "topic": "Cellular Energy",
+  "question": "A significant, uncontrolled loss of cellular order or energy flow in an organism ultimately results in:",
+  "options": [
+   "An automatic increase in enzyme activity to compensate",
+   "A temporary pause with no lasting consequences",
+   "Death, since organisms require continuous energy input to maintain their highly ordered state"
+  ],
+  "correct": 2,
+  "explanation": "Because living systems must continually use energy to maintain order against the natural tendency toward entropy, a severe and sustained disruption of energy flow or order ultimately leads to the death of the organism."
+ },
+ {
+  "id": 148,
+  "category": "Unit 3: Cellular Energetics",
+  "topic": "Cellular Energy",
+  "question": "In a metabolic pathway, the product of one reaction typically becomes:",
+  "options": [
+   "A completely unrelated molecule with no further use",
+   "Destroyed immediately to prevent further reactions",
+   "The reactant (substrate) for the next reaction in the sequence"
+  ],
+  "correct": 2,
+  "explanation": "Metabolic pathways are sequential: each reaction's product feeds into the next step as a reactant, enabling controlled, efficient, stepwise energy transfer (as seen in glycolysis and oxidative phosphorylation)."
+ },
+ {
+  "id": 149,
+  "category": "Unit 1: Chemistry of Life",
+  "topic": "Lipids",
+  "question": "Why are lipids generally described as hydrophobic?",
+  "options": [
+   "They are made entirely of nitrogenous bases",
+   "They carry a strong negative charge that repels water's positive regions",
+   "They are largely nonpolar, so they do not interact favorably with polar water molecules"
+  ],
+  "correct": 2,
+  "explanation": "Lipids consist mostly of nonpolar hydrocarbon chains, so they lack the polarity needed to form hydrogen bonds with water, making them hydrophobic ('water-fearing')."
+ },
+ {
+  "id": 150,
+  "category": "Unit 4: Cell Communication & Cell Cycle",
+  "topic": "Feedback",
+  "question": "Negative feedback mechanisms help maintain homeostasis by:",
+  "options": [
+   "Amplifying the initial stimulus further and further away from the set point",
+   "Having no measurable effect on the system at all",
+   "Reducing the initial stimulus and returning the system to its target set point"
+  ],
+  "correct": 2,
+  "explanation": "Negative feedback works to counteract a change — when a system deviates from its target/set point, negative feedback reduces the stimulus, helping return the variable to its normal range (homeostasis)."
+ },
+ {
+  "id": 151,
+  "category": "Unit 4: Cell Communication & Cell Cycle",
+  "topic": "Signal Transduction",
+  "question": "Cyclic AMP (cAMP) functions in cell signaling pathways as:",
+  "options": [
+   "A second messenger that relays and amplifies the intracellular signal",
+   "A structural component of the plasma membrane",
+   "The original extracellular ligand that initiates the pathway"
+  ],
+  "correct": 0,
+  "explanation": "cAMP is a classic 'second messenger' — an intracellular molecule produced in response to receptor activation that relays and amplifies the signal to produce the appropriate cellular response."
+ },
+ {
+  "id": 152,
+  "category": "Unit 2: Cells",
+  "topic": "Origins of Compartmentalization",
+  "question": "Which feature of eukaryotic cells distinguishes them from prokaryotic cells in terms of compartmentalization?",
+  "options": [
+   "Eukaryotic cells have no plasma membrane at all",
+   "Prokaryotic cells have a nucleus, while eukaryotic cells do not",
+   "Eukaryotic cells contain internal membrane-bound organelles, while prokaryotic cells generally lack them"
+  ],
+  "correct": 2,
+  "explanation": "A defining feature of eukaryotic cells is the presence of internal membrane-bound organelles (nucleus, ER, mitochondria, etc.), allowing for compartmentalized functions — something prokaryotic cells generally lack."
+ },
+ {
+  "id": 153,
+  "category": "Unit 2: Cells",
+  "topic": "Tonicity & Osmoregulation",
+  "question": "An isotonic solution relative to a cell's interior is one in which:",
+  "options": [
+   "The solute concentration outside is much higher than inside, causing the cell to shrink",
+   "The solute concentration outside the cell equals the solute concentration inside, resulting in no net water movement",
+   "The solute concentration outside is much lower than inside, causing the cell to swell"
+  ],
+  "correct": 1,
+  "explanation": "In an isotonic solution, solute concentrations inside and outside the cell are equal, so water moves into and out of the cell at equal rates, with no net change in cell volume."
+ },
+ {
+  "id": 154,
+  "category": "Unit 3: Cellular Energetics",
+  "topic": "Enzymes",
+  "question": "Which model describes how the substrate's shape must be compatible with the enzyme's active site for catalysis to occur efficiently?",
+  "options": [
+   "The endosymbiotic model",
+   "The enzyme-substrate complex model",
+   "The fluid mosaic model"
+  ],
+  "correct": 1,
+  "explanation": "The enzyme-substrate complex model explains that catalysis depends on a complementary fit in shape and charge between the substrate and the enzyme's active site."
+ },
+ {
+  "id": 155,
+  "category": "Unit 5: DNA & Heredity",
+  "topic": "Non-Mendelian Genetics",
+  "question": "Pleiotropy describes a situation in which:",
+  "options": [
+   "A single gene influences multiple, seemingly unrelated phenotypic traits",
+   "Multiple genes combine to influence a single trait",
+   "A trait is inherited independently of any gene"
+  ],
+  "correct": 0,
+  "explanation": "Pleiotropy occurs when one gene affects several different traits simultaneously, meaning those traits do not segregate independently of each other since they share the same genetic basis."
+ },
+ {
+  "id": 156,
+  "category": "Unit 4: Cell Communication & Cell Cycle",
+  "topic": "Cell Communication",
+  "question": "Which immune system interaction is a classic example of communication via direct cell-to-cell contact?",
+  "options": [
+   "Insulin binding to liver cell receptors",
+   "An antigen-presenting cell interacting directly with a helper T-cell",
+   "A hormone diffusing through the bloodstream"
+  ],
+  "correct": 1,
+  "explanation": "Communication between antigen-presenting cells (APCs) and helper T-cells, as well as helper T-cells and killer T-cells, occurs through direct physical contact between the cells' surface molecules."
+ },
+ {
+  "id": 157,
+  "category": "Unit 5: DNA & Heredity",
+  "topic": "Mendelian Genetics",
+  "question": "Mendel's law of segregation states that:",
+  "options": [
+   "An organism's phenotype is always identical to its genotype",
+   "The two alleles for a gene separate (segregate) from each other during gamete formation, so each gamete carries only one allele",
+   "Alleles for different genes are always inherited together as a single unit"
+  ],
+  "correct": 1,
+  "explanation": "The law of segregation describes how the two alleles an organism carries for a given gene are separated during meiosis, so each gamete receives only one of the two alleles."
+ },
+ {
+  "id": 158,
+  "category": "Unit 1: Chemistry of Life",
+  "topic": "Nucleic Acids",
+  "question": "During DNA synthesis, in which direction are new nucleotides added to a growing strand?",
+  "options": [
+   "Nucleotides are added to the 5' end of the growing strand",
+   "Nucleotides are added to the 3' end of the growing strand",
+   "Nucleotides can be added equally to either end"
+  ],
+  "correct": 1,
+  "explanation": "New nucleotides are always added to the free 3'-hydroxyl end of the growing strand, meaning synthesis proceeds in the 5' to 3' direction."
+ },
+ {
+  "id": 159,
+  "category": "Unit 4: Cell Communication & Cell Cycle",
+  "topic": "Cell Cycle",
+  "question": "Which checkpoint in the cell cycle primarily verifies that DNA has been accurately and completely replicated before mitosis begins?",
+  "options": [
+   "The G0 checkpoint",
+   "The metaphase plate checkpoint only in meiosis",
+   "The G2 checkpoint"
+  ],
+  "correct": 2,
+  "explanation": "The G2 checkpoint occurs at the end of G2 phase (after S phase) and checks for DNA replication errors and damage before allowing the cell to enter mitosis."
+ },
+ {
+  "id": 160,
+  "category": "Unit 1: Chemistry of Life",
+  "topic": "Proteins",
+  "question": "A protein made of more than one polypeptide chain (such as hemoglobin) exhibits which level of structure?",
+  "options": [
+   "Primary structure",
+   "Quaternary structure",
+   "Secondary structure"
+  ],
+  "correct": 1,
+  "explanation": "Quaternary structure describes the arrangement and interaction of multiple polypeptide subunits into one functional protein complex."
+ },
+ {
+  "id": 161,
+  "category": "Unit 4: Cell Communication & Cell Cycle",
+  "topic": "Signal Transduction Outcomes",
+  "question": "Epinephrine's stimulation of glycogen breakdown in mammals is an example of:",
+  "options": [
+   "A mutation disrupting normal cell communication",
+   "A hormone triggering a signal transduction pathway that changes cell function",
+   "Direct cell-to-cell contact signaling"
+  ],
+  "correct": 1,
+  "explanation": "Epinephrine (a hormone) binds to receptors on target cells (e.g., liver cells), triggering a signal transduction pathway (often involving GPCRs and cAMP) that activates enzymes to break down glycogen into glucose."
+ },
+ {
+  "id": 162,
+  "category": "Unit 1: Chemistry of Life",
+  "topic": "Water & Hydrogen Bonding",
+  "question": "Which of the following is NOT a result of hydrogen bonding between water molecules?",
+  "options": [
+   "Cohesion between water molecules",
+   "High specific heat capacity",
+   "Water's ability to dissolve nonpolar lipids directly"
+  ],
+  "correct": 2,
+  "explanation": "Water's polarity and hydrogen bonding make it an excellent solvent for polar and ionic substances, but nonpolar lipids are hydrophobic and do NOT dissolve directly in water — this is why lipids form membranes instead."
+ },
+ {
+  "id": 163,
+  "category": "Unit 4: Cell Communication & Cell Cycle",
+  "topic": "Signal Transduction Outcomes",
+  "question": "Expression of the SRY gene triggering the male sexual development pathway is an example of:",
+  "options": [
+   "Direct cell-to-cell contact with no gene expression changes",
+   "A signal transduction pathway influencing gene expression and development",
+   "Negative feedback reducing hormone levels"
+  ],
+  "correct": 1,
+  "explanation": "The SRY gene's expression initiates a signaling cascade that leads to changes in gene expression, directing development down the male sexual differentiation pathway — illustrating how signaling pathways can shape development."
+ },
+ {
+  "id": 164,
+  "category": "Unit 5: DNA & Heredity",
+  "topic": "Environmental Effects on Phenotype",
+  "question": "Temperature-dependent sex determination in some reptiles is an example of:",
+  "options": [
+   "A purely genetic trait with zero environmental influence",
+   "An environmental factor directly influencing phenotype (and here, sex) despite a shared genetic background",
+   "A trait caused exclusively by mitochondrial DNA"
+  ],
+  "correct": 1,
+  "explanation": "In some reptiles, the incubation temperature of eggs (an environmental factor) determines the sex of the offspring, illustrating how environment can directly shape phenotype independent of simple genotype-based prediction."
+ },
+ {
+  "id": 165,
+  "category": "Unit 3: Cellular Energetics",
+  "topic": "Cellular Respiration",
+  "question": "Aerobic prokaryotes differ from anaerobic prokaryotes in cellular respiration mainly in that aerobic prokaryotes:",
+  "options": [
+   "Use oxygen as the terminal electron acceptor in their electron transport chain",
+   "Lack an electron transport chain entirely",
+   "Never produce ATP through oxidative phosphorylation"
+  ],
+  "correct": 0,
+  "explanation": "Aerobic prokaryotes rely on oxygen as the final electron acceptor, while anaerobic prokaryotes use alternative molecules (such as sulfate or nitrate) as terminal electron acceptors in their respiratory chains."
+ },
+ {
+  "id": 166,
+  "category": "Unit 4: Cell Communication & Cell Cycle",
+  "topic": "Cell Cycle",
+  "question": "Cells that permanently or temporarily stop dividing, such as mature neurons, typically exit the cell cycle and enter which phase?",
+  "options": [
+   "G0 phase",
+   "S phase",
+   "Metaphase"
+  ],
+  "correct": 0,
+  "explanation": "G0 is a resting phase outside the active cell cycle. Cells can remain here indefinitely (like most neurons) or re-enter the cycle if given the appropriate signals."
+ },
+ {
+  "id": 167,
+  "category": "Unit 1: Chemistry of Life",
+  "topic": "Lipids",
+  "question": "Why are saturated fats typically solid at room temperature while unsaturated fats are typically liquid (oils)?",
+  "options": [
+   "Saturated fats have a polar head group that solidifies at room temperature",
+   "Unsaturated fats contain more carbon atoms per molecule, making them heavier",
+   "Saturated fatty acid chains are straight and pack tightly together, while unsaturated chains are kinked and pack loosely"
+  ],
+  "correct": 2,
+  "explanation": "The straight chains of saturated fatty acids stack closely, raising the melting point (solid at room temp). The kinks in unsaturated fatty acid chains prevent tight packing, lowering the melting point (liquid at room temp)."
+ },
+ {
+  "id": 168,
+  "category": "Unit 5: DNA & Heredity",
+  "topic": "Non-Mendelian Genetics",
+  "question": "Sex-linked traits are determined by genes located on:",
+  "options": [
+   "Any autosomal chromosome at random",
+   "Only the mitochondrial genome",
+   "The sex chromosomes (X or Y)"
+  ],
+  "correct": 2,
+  "explanation": "Sex-linked inheritance refers specifically to genes carried on the sex chromosomes (X or Y), which leads to characteristic inheritance patterns that differ between males and females (e.g., X-linked recessive traits appearing more often in XY individuals)."
+ },
+ {
+  "id": 169,
+  "category": "Unit 1: Chemistry of Life",
+  "topic": "Macromolecule Reactions",
+  "question": "Hydrolysis reactions break down polymers into monomers by:",
+  "options": [
+   "Adding a water molecule across the bond, with H going to one monomer and OH to the other",
+   "Removing a water molecule from between two monomers",
+   "Using only enzymes with no water involved"
+  ],
+  "correct": 0,
+  "explanation": "Hydrolysis is the reverse of dehydration synthesis — water is consumed (added) to cleave the covalent bond, splitting the hydrogen and hydroxyl group between the two resulting monomers."
+ },
+ {
+  "id": 170,
+  "category": "Unit 3: Cellular Energetics",
+  "topic": "Cellular Respiration",
+  "question": "Where does the Krebs (citric acid) cycle take place in eukaryotic cells?",
+  "options": [
+   "The cytosol",
+   "The mitochondrial matrix",
+   "The thylakoid lumen"
+  ],
+  "correct": 1,
+  "explanation": "The Krebs cycle occurs in the mitochondrial matrix, where organic intermediates release CO2 while electrons are transferred to the coenzymes NAD+ and FAD, forming NADH and FADH2."
+ },
+ {
+  "id": 171,
+  "category": "Unit 5: DNA & Heredity",
+  "topic": "DNA/RNA Structure",
+  "question": "Histones function in eukaryotic cells to:",
+  "options": [
+   "Help condense and package DNA into chromatin",
+   "Catalyze the hydrolysis of RNA molecules",
+   "Serve as the primary energy source for the cell"
+  ],
+  "correct": 0,
+  "explanation": "Histones are proteins around which DNA wraps, helping to condense the long DNA molecule into a compact, organized chromatin structure within the eukaryotic nucleus."
+ },
+ {
+  "id": 172,
+  "category": "Unit 1: Chemistry of Life",
+  "topic": "Water & Hydrogen Bonding",
+  "question": "Water's high specific heat capacity is biologically important mainly because it:",
+  "options": [
+   "Causes water to boil at a lower temperature than most liquids",
+   "Helps organisms and bodies of water resist large, rapid changes in temperature",
+   "Allows water to dissolve nonpolar lipids easily"
+  ],
+  "correct": 1,
+  "explanation": "A high specific heat capacity means it takes a large amount of energy to change water's temperature, helping maintain homeostasis in organisms and stabilizing aquatic environments."
+ },
+ {
+  "id": 173,
+  "category": "Unit 4: Cell Communication & Cell Cycle",
+  "topic": "Feedback",
+  "question": "Positive feedback mechanisms work by:",
+  "options": [
+   "Having no relationship to the original stimulus",
+   "Amplifying a response, moving the variable further away from its initial set point",
+   "Bringing the variable back toward its initial set point"
+  ],
+  "correct": 1,
+  "explanation": "Unlike negative feedback, positive feedback amplifies the original stimulus/response, pushing a variable further from its starting point — useful in specific processes like labor or blood clotting, but not for routine homeostasis."
+ },
+ {
+  "id": 174,
+  "category": "Unit 1: Chemistry of Life",
+  "topic": "Proteins",
+  "question": "Which statement correctly compares hydrophobic and hydrophilic amino acid R groups?",
+  "options": [
+   "Hydrophobic R groups always form peptide bonds, while hydrophilic R groups never do",
+   "Hydrophilic R groups are always larger than hydrophobic R groups",
+   "Hydrophobic R groups tend to cluster in a protein's interior away from water, while hydrophilic R groups tend to be exposed to the aqueous surroundings"
+  ],
+  "correct": 2,
+  "explanation": "In an aqueous cellular environment, nonpolar (hydrophobic) side chains fold inward away from water, while polar/charged (hydrophilic) side chains tend to be positioned on the protein's exterior, surrounded by water."
+ },
+ {
+  "id": 175,
+  "category": "Unit 4: Cell Communication & Cell Cycle",
+  "topic": "Mitosis",
+  "question": "Which of the following occurs during telophase of mitosis?",
+  "options": [
+   "Chromosomes first begin to condense",
+   "Homologous chromosomes pair up via synapsis",
+   "The mitotic spindle breaks down and new nuclear envelopes form around each set of chromosomes"
+  ],
+  "correct": 2,
+  "explanation": "Telophase marks the end of mitosis proper: the spindle disassembles, chromosomes begin to decondense, and new nuclear envelopes form around each of the two separated sets of chromosomes."
+ },
+ {
+  "id": 176,
+  "category": "Unit 3: Cellular Energetics",
+  "topic": "Photosynthesis",
+  "question": "Which pigment within the chloroplast's photosystems absorbs light energy and boosts electrons to a higher energy level?",
+  "options": [
+   "Chlorophyll",
+   "Cellulose",
+   "Hemoglobin"
+  ],
+  "correct": 0,
+  "explanation": "Chlorophyll molecules within photosystems I and II absorb photons of light, exciting their electrons to a higher energy state, which initiates the flow of electrons through the photosynthetic electron transport chain."
+ },
+ {
+  "id": 177,
+  "category": "Unit 2: Cells",
+  "topic": "Membrane Permeability",
+  "question": "Why can small polar molecules like water pass through the membrane in limited amounts, even without a dedicated channel?",
+  "options": [
+   "Their small size allows some passage despite the hydrophobic interior, though channels like aquaporins greatly improve the rate",
+   "They are actually nonpolar once inside the membrane",
+   "They bind permanently to membrane phospholipids and never actually cross"
+  ],
+  "correct": 0,
+  "explanation": "Very small polar molecules, like water and ammonia, can slip through the hydrophobic membrane interior in small amounts due to their size, though facilitated diffusion through protein channels (e.g., aquaporins for water) is much more efficient."
+ },
+ {
+  "id": 178,
+  "category": "Unit 4: Cell Communication & Cell Cycle",
+  "topic": "Feedback",
+  "question": "Blood sugar regulation by insulin and glucagon is a classic example of:",
+  "options": [
+   "Negative feedback",
+   "Direct cell-to-cell contact signaling",
+   "Positive feedback"
+  ],
+  "correct": 0,
+  "explanation": "Blood glucose regulation via insulin (lowering blood sugar) and glucagon (raising blood sugar) is a textbook example of negative feedback, keeping blood glucose levels within a healthy, narrow range."
+ },
+ {
+  "id": 179,
+  "category": "Unit 4: Cell Communication & Cell Cycle",
+  "topic": "Feedback",
+  "question": "The ripening of fruit, which accelerates once it begins, is generally classified as an example of:",
+  "options": [
+   "Positive feedback",
+   "Direct cell contact signaling only",
+   "Negative feedback"
+  ],
+  "correct": 0,
+  "explanation": "As fruit begins to ripen, it releases ethylene gas, which promotes further ripening — an amplifying, self-reinforcing process characteristic of positive feedback."
+ },
+ {
+  "id": 180,
+  "category": "Unit 2: Cells",
+  "topic": "Ribosomes",
+  "question": "Ribosomes are found in all forms of life (bacteria, archaea, and eukaryotes), which is considered evidence for:",
+  "options": [
+   "The idea that ribosomes evolved only recently in eukaryotes",
+   "Common ancestry among all living organisms",
+   "The independent, unrelated evolution of each domain of life"
+  ],
+  "correct": 1,
+  "explanation": "Because ribosomes with a similar basic structure and function (protein synthesis from rRNA and protein) are present in all domains of life, this is strong evidence that all living things share a common evolutionary ancestor."
+ },
+ {
+  "id": 181,
+  "category": "Unit 2: Cells",
+  "topic": "Plasma Membrane",
+  "question": "Which of the following best explains why nonpolar hormones, such as steroid hormones, can diffuse directly across the plasma membrane?",
+  "options": [
+   "They bind to channel proteins that are also nonpolar",
+   "They are actively pumped across the membrane using ATP",
+   "Their nonpolar structure allows them to pass through the hydrophobic phospholipid interior of the membrane"
+  ],
+  "correct": 2,
+  "explanation": "Steroid hormones are lipid-soluble (nonpolar), allowing them to diffuse directly through the hydrophobic core of the phospholipid bilayer without needing a channel or transport protein, often binding receptors inside the cell."
+ },
+ {
+  "id": 182,
+  "category": "Unit 4: Cell Communication & Cell Cycle",
+  "topic": "Mitosis",
+  "question": "What is the primary biological role of mitosis in a multicellular eukaryotic organism?",
+  "options": [
+   "To ensure accurate transfer of a complete, identical genome to two daughter cells for growth, tissue repair, or asexual reproduction",
+   "To produce four genetically unique haploid gametes",
+   "To shuffle genetic material between homologous chromosomes"
+  ],
+  "correct": 0,
+  "explanation": "Mitosis produces two genetically identical daughter cells from one parent cell, supporting growth, tissue repair, and (in some organisms) asexual reproduction — distinct from meiosis, which produces genetically varied haploid gametes."
+ },
+ {
+  "id": 183,
+  "category": "Unit 1: Chemistry of Life",
+  "topic": "Lipids",
+  "question": "Which lipid-related molecules are major components of cell membranes and help form the lipid bilayer?",
+  "options": [
+   "Phospholipids",
+   "Triglycerides",
+   "Steroid hormones like testosterone"
+  ],
+  "correct": 0,
+  "explanation": "Phospholipids, with their hydrophilic heads and hydrophobic tails, spontaneously form the bilayer structure that is the foundation of cell and plasma membranes. Triglycerides are used mainly for energy storage."
+ },
+ {
+  "id": 184,
+  "category": "Unit 2: Cells",
+  "topic": "Origins of Compartmentalization",
+  "question": "Which piece of evidence supports the endosymbiotic origin of mitochondria and chloroplasts?",
+  "options": [
+   "They lack any membrane and float freely in the cytosol",
+   "They are found only in the nucleus of the cell",
+   "They contain their own circular DNA and double membranes, similar to free-living bacteria"
+  ],
+  "correct": 2,
+  "explanation": "Mitochondria and chloroplasts have their own circular DNA (like bacteria), ribosomes similar to those of prokaryotes, and double membranes — all consistent with having originated as free-living prokaryotes engulfed by a host cell."
+ },
+ {
+  "id": 185,
+  "category": "Unit 2: Cells",
+  "topic": "Membrane Transport",
+  "question": "Passive transport differs from active transport in that passive transport:",
+  "options": [
+   "Only occurs through large vesicles, never through the membrane directly",
+   "Always requires ATP to move substances against a gradient",
+   "Moves substances from high to low concentration without requiring metabolic energy"
+  ],
+  "correct": 2,
+  "explanation": "Passive transport relies on a concentration gradient (high to low) and does not require cellular energy input, unlike active transport, which moves substances against a gradient using ATP."
+ },
+ {
+  "id": 186,
+  "category": "Unit 5: DNA & Heredity",
+  "topic": "DNA Replication",
+  "question": "Which enzyme is responsible for unwinding the DNA double helix during replication?",
+  "options": [
+   "Ligase",
+   "Helicase",
+   "DNA polymerase"
+  ],
+  "correct": 1,
+  "explanation": "Helicase breaks the hydrogen bonds between the two DNA strands, unwinding the double helix and creating the replication fork where synthesis occurs."
+ },
+ {
+  "id": 187,
+  "category": "Unit 3: Cellular Energetics",
+  "topic": "Cellular Respiration",
+  "question": "In aerobic cellular respiration, which molecule serves as the final (terminal) electron acceptor at the end of the electron transport chain?",
+  "options": [
+   "Glucose",
+   "Carbon dioxide",
+   "Oxygen"
+  ],
+  "correct": 2,
+  "explanation": "In aerobic respiration, oxygen is the final electron acceptor in the electron transport chain, combining with electrons and protons to form water. Anaerobic organisms use other terminal electron acceptors instead."
+ },
+ {
+  "id": 188,
+  "category": "Unit 5: DNA & Heredity",
+  "topic": "Mendelian Genetics",
+  "question": "Fertilization increases genetic variation in a population mainly by:",
+  "options": [
+   "Combining two haploid gametes (each with potentially unique allele combinations) into a new, unique diploid zygote",
+   "Preventing any new combinations of alleles from forming",
+   "Doubling the exact same set of chromosomes with no new combinations"
+  ],
+  "correct": 0,
+  "explanation": "Because each gamete already carries a unique combination of alleles (from independent assortment and crossing over), fertilization's fusion of two different gametes further multiplies the possible genetic combinations in offspring."
+ },
+ {
+  "id": 189,
+  "category": "Unit 3: Cellular Energetics",
+  "topic": "Enzymes",
+  "question": "The 'active site' of an enzyme refers to:",
+  "options": [
+   "The specific region where the substrate binds and the chemical reaction is catalyzed",
+   "A random region with no specific shape requirements",
+   "The part of the enzyme that is always destroyed after one reaction"
+  ],
+  "correct": 0,
+  "explanation": "The active site is a specially shaped and charged region of the enzyme that binds a specific substrate, forming an enzyme-substrate complex that facilitates the reaction."
+ },
+ {
+  "id": 190,
+  "category": "Unit 2: Cells",
+  "topic": "Cell Size & SA:V",
+  "question": "Root hair cells and gut epithelial cells both have highly folded or extended surfaces. This structural feature mainly serves to:",
+  "options": [
+   "Prevent any exchange of materials with the environment",
+   "Decrease the cell's metabolic rate",
+   "Increase surface area for more efficient absorption of nutrients or water"
+  ],
+  "correct": 2,
+  "explanation": "Structures like root hairs and the folded microvilli of gut epithelial cells increase surface area relative to volume, improving the efficiency of nutrient and water absorption."
+ },
+ {
+  "id": 191,
+  "category": "Unit 5: DNA & Heredity",
+  "topic": "Mendelian Genetics",
+  "question": "If a heterozygous (Aa) individual is crossed with a homozygous recessive (aa) individual, what phenotypic ratio would Mendel's laws predict in the offspring (assuming complete dominance)?",
+  "options": [
+   "3:1 ratio of dominant to recessive phenotype",
+   "1:1 ratio of dominant to recessive phenotype",
+   "All offspring will show the recessive phenotype"
+  ],
+  "correct": 1,
+  "explanation": "A test cross between a heterozygote (Aa) and a homozygous recessive (aa) is expected to produce offspring in a 1:1 ratio of Aa (dominant phenotype) to aa (recessive phenotype)."
+ },
+ {
+  "id": 192,
+  "category": "Unit 4: Cell Communication & Cell Cycle",
+  "topic": "Cell Cycle",
+  "question": "What primarily happens during the G1 phase of the cell cycle?",
+  "options": [
+   "DNA replication occurs, producing sister chromatids",
+   "The cell is metabolically active, growing and duplicating organelles and cytosolic components",
+   "The cell divides into two daughter cells"
+  ],
+  "correct": 1,
+  "explanation": "G1 (Gap 1) is a growth phase where the cell increases in size, synthesizes proteins, and duplicates organelles, in preparation for DNA replication in S phase."
+ },
+ {
+  "id": 193,
+  "category": "Unit 4: Cell Communication & Cell Cycle",
+  "topic": "Cell Cycle",
+  "question": "During the G2 phase of the cell cycle, which of the following occurs?",
+  "options": [
+   "Cytokinesis physically splits the cell into two",
+   "Protein synthesis continues, large quantities of ATP are produced, and centrosomes replicate",
+   "DNA is actively being replicated for the first time"
+  ],
+  "correct": 1,
+  "explanation": "G2 is the final growth phase of interphase before mitosis, during which the cell continues synthesizing proteins, producing ATP, and replicating centrosomes to prepare for cell division."
+ },
+ {
+  "id": 194,
+  "category": "Unit 2: Cells",
+  "topic": "Endomembrane System",
+  "question": "Lysosomes primarily function to:",
+  "options": [
+   "Synthesize ATP through cellular respiration",
+   "Store genetic information for the cell",
+   "Digest materials using hydrolytic enzymes and play a role in programmed cell death"
+  ],
+  "correct": 2,
+  "explanation": "Lysosomes are membrane-enclosed sacs containing hydrolytic (digestive) enzymes. They break down macromolecules, old organelles, and can trigger apoptosis (programmed cell death)."
+ },
+ {
+  "id": 195,
+  "category": "Unit 5: DNA & Heredity",
+  "topic": "Meiosis",
+  "question": "By the end of meiosis II, how many haploid daughter cells have been produced from one original diploid cell, and what is true of their chromatids?",
+  "options": [
+   "One haploid daughter cell with duplicated chromosomes",
+   "Four haploid daughter cells, each with unduplicated chromosomes (single chromatids)",
+   "Two diploid daughter cells, each with duplicated chromosomes"
+  ],
+  "correct": 1,
+  "explanation": "Meiosis I produces two haploid cells (with sister chromatids still attached); meiosis II separates those sister chromatids, resulting in four haploid daughter cells, each with single, unduplicated chromatids."
+ },
+ {
+  "id": 196,
+  "category": "Unit 1: Chemistry of Life",
+  "topic": "Proteins",
+  "question": "Disulfide bridges, which can help stabilize a protein's tertiary structure, form between which type of amino acid side chains?",
+  "options": [
+   "Side chains containing phosphate groups",
+   "Sulfur-containing side chains (such as cysteine)",
+   "Side chains containing only carbon and hydrogen"
+  ],
+  "correct": 1,
+  "explanation": "Disulfide bridges are covalent bonds that form between the sulfur atoms of two cysteine side chains, helping to stabilize a protein's folded tertiary (or quaternary) structure."
+ },
+ {
+  "id": 197,
+  "category": "Unit 5: DNA & Heredity",
+  "topic": "Non-Mendelian Genetics",
+  "question": "Why do sex-linked recessive traits typically appear more frequently in XY individuals than in XX individuals?",
+  "options": [
+   "Sex-linked traits are unrelated to the number of X chromosomes present",
+   "XY individuals have only one X chromosome, so a single recessive allele on that X is always expressed (no second X to potentially mask it)",
+   "XY individuals always have two copies of every X-linked gene"
+  ],
+  "correct": 1,
+  "explanation": "Because XY individuals have only one X chromosome, any recessive allele present on that X chromosome will be expressed, since there is no second X chromosome carrying a potentially dominant, masking allele."
+ },
+ {
+  "id": 198,
+  "category": "Unit 2: Cells",
+  "topic": "Cell Size & SA:V",
+  "question": "Why are cells generally small rather than very large?",
+  "options": [
+   "Cell size has no relationship to material exchange efficiency",
+   "Beyond a certain size, the surface area-to-volume ratio becomes too low to support efficient exchange of materials with the environment",
+   "Large cells cannot synthesize proteins at all"
+  ],
+  "correct": 1,
+  "explanation": "As cell volume increases, surface area does not increase proportionally, lowering the surface area-to-volume ratio. This restricts how efficiently a cell can exchange nutrients, gases, and waste, limiting practical cell size."
+ },
+ {
+  "id": 199,
+  "category": "Unit 4: Cell Communication & Cell Cycle",
+  "topic": "Cell Communication",
+  "question": "Morphogens are signaling molecules important in which biological process?",
+  "options": [
+   "ATP synthesis in the mitochondria",
+   "Embryonic development, where they help establish patterns and cell fates",
+   "DNA replication during the S phase"
+  ],
+  "correct": 1,
+  "explanation": "Morphogens are signaling molecules that diffuse through developing tissue, forming concentration gradients that help pattern the embryo and determine the fates of different cells."
+ },
+ {
+  "id": 200,
+  "category": "Unit 4: Cell Communication & Cell Cycle",
+  "topic": "Mitosis",
+  "question": "During which stage of mitosis do sister chromatids condense and the mitotic spindle begin to form?",
+  "options": [
+   "Prophase",
+   "Telophase",
+   "Anaphase"
+  ],
+  "correct": 0,
+  "explanation": "In prophase, chromatin condenses into visible sister chromatids, the mitotic spindle begins to assemble, and centrosomes start migrating toward opposite poles of the cell."
+ }
+]

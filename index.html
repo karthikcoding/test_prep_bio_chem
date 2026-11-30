@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>JuiceBox's Unit 5 Reactions FRQ Practice</title>
+<title>JuiceBox's FRQ Practice</title>
 <style>
   :root {
     --bg: #0f172a;
@@ -232,6 +232,28 @@
     padding: 4px;
   }
   .restart-link:hover { color: var(--text); }
+  .subject-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 10px;
+  }
+  .subject-btn {
+    text-align: left;
+    background: #0f172a;
+    border: 1.5px solid var(--card-border);
+    color: var(--text);
+    padding: 20px;
+    border-radius: 14px;
+    cursor: pointer;
+    transition: border-color 0.15s, background 0.15s;
+    font-family: inherit;
+  }
+  .subject-btn:hover { border-color: var(--accent); background: #142238; }
+  .subject-btn .emoji { font-size: 1.6rem; margin-right: 10px; }
+  .subject-btn .title { font-size: 1.1rem; font-weight: 700; color: #fff; }
+  .subject-btn .desc { font-size: 0.85rem; color: var(--text-dim); margin-top: 4px; }
+  .subject-btn .resume { font-size: 0.78rem; color: var(--accent); margin-top: 6px; }
   @media (max-width: 520px) {
     .card { padding: 18px; }
     header h1 { font-size: 1.25rem; }
@@ -241,30 +263,57 @@
 <body>
 <div class="wrap">
   <header>
-    <h1>⚗️ JuiceBox's Unit 5 Reactions FRQ Practice</h1>
-    <div class="sub">200 free-response-style questions · pick the best answer</div>
+    <h1 id="pageTitle">📚 JuiceBox's FRQ Practice</h1>
+    <div class="sub" id="pageSub">Choose a subject to start practicing</div>
   </header>
 
-  <div class="topbar">
+  <div class="topbar" id="topbar" style="display:none;">
     <span class="stat-pill">Question <b id="statCurrent">0</b> / <span id="statTotal">200</span></span>
     <span class="stat-pill">Score: <b id="statScore">0</b> / <span id="statAnswered">0</span></span>
-    <button class="restart-link" id="restartTop">Restart session</button>
+    <span>
+      <button class="restart-link" id="switchSubjectTop">Switch subject</button>
+      <button class="restart-link" id="restartTop">Restart session</button>
+    </span>
   </div>
-  <div class="progress-bar-outer"><div class="progress-bar-inner" id="progressBar" style="width:0%"></div></div>
+  <div class="progress-bar-outer" id="progressOuter" style="display:none;"><div class="progress-bar-inner" id="progressBar" style="width:0%"></div></div>
 
   <div class="card" id="cardArea">
     <!-- injected by JS -->
   </div>
 
-  <div class="footer-note">Questions are randomized from your Unit 5 materials: synthesis, decomposition, single &amp; double replacement, combustion, balancing, states of matter, solubility rules, and physical/chemical change. Good luck tomorrow, JuiceBox!</div>
+  <div class="footer-note" id="footerNote">Pick Chemistry or AP Biology above to begin. Good luck, JuiceBox!</div>
 </div>
 
 <script src="data.js"></script>
+<script src="bio_data.js"></script>
 <script>
-const STORAGE_KEY = "juicebox_u5_frq_v1";
+const SUBJECTS = {
+  chemistry: {
+    label: "Chemistry — Unit 5 Reactions",
+    emoji: "⚗️",
+    desc: "Synthesis, decomposition, single & double replacement, combustion, balancing, solubility rules, states of matter, and physical/chemical change.",
+    bank: QUESTION_BANK,
+    storageKey: "juicebox_u5_frq_v1",
+    footer: "Questions are randomized from your Unit 5 materials: synthesis, decomposition, single &amp; double replacement, combustion, balancing, states of matter, solubility rules, and physical/chemical change. Good luck, JuiceBox!"
+  },
+  biology: {
+    label: "AP Biology — Units 1-5",
+    emoji: "🧬",
+    desc: "Chemistry of Life, Cells, Cellular Energetics, Cell Communication & Cell Cycle, and DNA & Heredity.",
+    bank: BIO_QUESTION_BANK,
+    storageKey: "juicebox_apbio_v1",
+    footer: "Questions are randomized from your AP Biology Units 1-5 materials: chemistry of life, cells, cellular energetics, cell communication &amp; cell cycle, and heredity. Good luck, JuiceBox!"
+  }
+};
+
+let activeKey = null; // "chemistry" | "biology" | null
+function STORAGE_KEY_FOR(key) { return SUBJECTS[key].storageKey; }
 const BATCH_SIZE = 6;
 const BIG_BATCH_SIZE = 30;
-const TOTAL = QUESTION_BANK.length;
+const SUBJECT_PICKER_KEY = "juicebox_last_subject";
+
+function currentBank() { return SUBJECTS[activeKey].bank; }
+function currentTotal() { return currentBank().length; }
 
 function shuffle(arr) {
   const a = arr.slice();
@@ -277,7 +326,7 @@ function shuffle(arr) {
 
 function freshState() {
   return {
-    order: shuffle(QUESTION_BANK.map(q => q.id)),
+    order: shuffle(currentBank().map(q => q.id)),
     index: 0,            // how many questions have been answered so far
     score: 0,
     answered: 0,
@@ -293,10 +342,10 @@ function freshState() {
 
 function loadState() {
   try {
-    const raw = localStorage.getItem(STORAGE_KEY);
+    const raw = localStorage.getItem(STORAGE_KEY_FOR(activeKey));
     if (!raw) return freshState();
     const parsed = JSON.parse(raw);
-    if (!parsed.order || parsed.order.length !== TOTAL) return freshState();
+    if (!parsed.order || parsed.order.length !== currentTotal()) return freshState();
     return parsed;
   } catch (e) {
     return freshState();
@@ -304,20 +353,39 @@ function loadState() {
 }
 
 function saveState() {
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+  localStorage.setItem(STORAGE_KEY_FOR(activeKey), JSON.stringify(state));
 }
 
-let state = loadState();
+function hasSavedProgress(key) {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY_FOR(key));
+    if (!raw) return null;
+    const parsed = JSON.parse(raw);
+    if (!parsed.answered || parsed.answered <= 0) return null;
+    return parsed;
+  } catch (e) {
+    return null;
+  }
+}
 
-const byId = {};
-QUESTION_BANK.forEach(q => byId[q.id] = q);
+let state = null;
+
+function byIdFor(key) {
+  if (!SUBJECTS[key]._byId) {
+    const map = {};
+    SUBJECTS[key].bank.forEach(q => map[q.id] = q);
+    SUBJECTS[key]._byId = map;
+  }
+  return SUBJECTS[key]._byId;
+}
 
 function currentQuestion() {
   if (state.index >= state.order.length) return null;
-  return byId[state.order[state.index]];
+  return byIdFor(activeKey)[state.order[state.index]];
 }
 
 function updateTopStats() {
+  const TOTAL = currentTotal();
   document.getElementById("statCurrent").textContent = Math.min(state.index + (state.mode === "question" ? 1 : 0), TOTAL);
   document.getElementById("statTotal").textContent = TOTAL;
   document.getElementById("statScore").textContent = state.score;
@@ -431,7 +499,7 @@ function commitAnswer(isCorrect, q) {
 
   if (state.recentBatch.length >= BATCH_SIZE) {
     state.mode = "recap6";
-  } else if (state.index >= TOTAL) {
+  } else if (state.index >= currentTotal()) {
     state.mode = "final";
   }
   saveState();
@@ -463,7 +531,7 @@ function renderRecap6() {
     state.recentBatch = [];
     if (state.bigBatch.length >= BIG_BATCH_SIZE) {
       state.mode = "recap30";
-    } else if (state.index >= TOTAL) {
+    } else if (state.index >= currentTotal()) {
       state.mode = "final";
     } else {
       state.mode = "question";
@@ -499,7 +567,7 @@ function renderRecap30() {
   `;
   document.getElementById("continueBtn30").onclick = () => {
     state.bigBatch = [];
-    state.mode = (state.index >= TOTAL) ? "final" : "question";
+    state.mode = (state.index >= currentTotal()) ? "final" : "question";
     saveState();
     render();
   };
@@ -516,7 +584,7 @@ function renderFinal() {
     <div class="recap">
       <h2>🏁 Final Results</h2>
       <div class="big-score">${state.score} / ${state.answered} <small>(${p}%)</small></div>
-      <div class="encouragement">${feedbackLine(p)} You made it through all ${TOTAL} questions — great effort preparing for tomorrow's quiz.</div>
+      <div class="encouragement">${feedbackLine(p)} You made it through all ${currentTotal()} questions — great effort preparing for tomorrow's quiz.</div>
       ${catMisses.length ? `
         <div style="color:var(--text-dim); font-size:0.9rem; margin-top:14px;">Weakest categories:</div>
         <ul class="topic-list">
@@ -533,23 +601,74 @@ function renderFinal() {
     </div>
   `;
   document.getElementById("restartBtnFinal").onclick = restartSession;
-  document.getElementById("statCurrent").textContent = TOTAL;
+  document.getElementById("statCurrent").textContent = currentTotal();
   updateTopStats();
 }
 
 function restartSession() {
-  if (!confirm("Restart your practice session? This clears your current score and reshuffles all 200 questions.")) return;
+  if (!confirm("Restart your practice session? This clears your current score and reshuffles all " + currentTotal() + " questions.")) return;
   state = freshState();
   saveState();
   render();
 }
 
+function showAppChrome(show) {
+  document.getElementById("topbar").style.display = show ? "flex" : "none";
+  document.getElementById("progressOuter").style.display = show ? "block" : "none";
+}
+
+function renderSubjectPicker() {
+  activeKey = null;
+  showAppChrome(false);
+  document.getElementById("pageTitle").textContent = "📚 JuiceBox's FRQ Practice";
+  document.getElementById("pageSub").textContent = "Choose a subject to start practicing";
+  document.getElementById("footerNote").textContent = "Pick Chemistry or AP Biology above to begin. Good luck, JuiceBox!";
+  const card = document.getElementById("cardArea");
+  let html = `<div class="subject-grid">`;
+  Object.keys(SUBJECTS).forEach(key => {
+    const s = SUBJECTS[key];
+    const saved = hasSavedProgress(key);
+    const resumeText = saved ? `Resume — ${saved.score}/${saved.answered} so far` : `Start fresh — ${s.bank.length} questions`;
+    html += `
+      <button class="subject-btn" data-key="${key}">
+        <span class="emoji">${s.emoji}</span><span class="title">${escapeHtml(s.label)}</span>
+        <div class="desc">${escapeHtml(s.desc)}</div>
+        <div class="resume">${escapeHtml(resumeText)}</div>
+      </button>`;
+  });
+  html += `</div>`;
+  card.innerHTML = html;
+  card.querySelectorAll(".subject-btn").forEach(btn => {
+    btn.onclick = () => selectSubject(btn.getAttribute("data-key"));
+  });
+}
+
+function selectSubject(key) {
+  activeKey = key;
+  localStorage.setItem(SUBJECT_PICKER_KEY, key);
+  state = loadState();
+  showAppChrome(true);
+  const s = SUBJECTS[key];
+  document.getElementById("pageTitle").textContent = `${s.emoji} JuiceBox's ${s.label} FRQ Practice`;
+  document.getElementById("pageSub").textContent = `${s.bank.length} free-response-style questions · pick the best answer`;
+  document.getElementById("footerNote").innerHTML = s.footer;
+  render();
+}
+
+function switchSubject() {
+  renderSubjectPicker();
+}
+
 function render() {
+  if (activeKey === null) {
+    renderSubjectPicker();
+    return;
+  }
   if (state.mode === "recap6") {
     renderRecap6();
   } else if (state.mode === "recap30") {
     renderRecap30();
-  } else if (state.mode === "final" || state.index >= TOTAL) {
+  } else if (state.mode === "final" || state.index >= currentTotal()) {
     renderFinal();
   } else {
     renderQuestion();
@@ -557,6 +676,7 @@ function render() {
 }
 
 document.getElementById("restartTop").onclick = restartSession;
+document.getElementById("switchSubjectTop").onclick = switchSubject;
 
 render();
 </script>
