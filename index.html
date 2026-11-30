@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JuiceBox's Unit 5 Reactions FRQ Practice</title>
+<style>
+  :root {
+    --bg: #0f172a;
+    --card: #1e293b;
+    --card-border: #334155;
+    --text: #e2e8f0;
+    --text-dim: #94a3b8;
+    --accent: #38bdf8;
+    --accent-dim: #0ea5e9;
+    --good: #22c55e;
+    --good-bg: #052e16;
+    --bad: #f87171;
+    --bad-bg: #2b0a0a;
+    --warn: #fbbf24;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: linear-gradient(180deg, #0f172a 0%, #111827 100%);
+    color: var(--text);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 24px 16px 60px;
+  }
+  .wrap {
+    width: 100%;
+    max-width: 720px;
+  }
+  header {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  header h1 {
+    font-size: 1.5rem;
+    margin: 0 0 4px;
+    color: #fff;
+  }
+  header .sub {
+    color: var(--text-dim);
+    font-size: 0.95rem;
+  }
+  .topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+    flex-wrap: wrap;
+  }
+  .stat-pill {
+    background: var(--card);
+    border: 1px solid var(--card-border);
+    border-radius: 999px;
+    padding: 6px 14px;
+    font-size: 0.85rem;
+    color: var(--text-dim);
+  }
+  .stat-pill b { color: var(--accent); }
+  .progress-bar-outer {
+    background: var(--card);
+    border-radius: 999px;
+    height: 8px;
+    overflow: hidden;
+    margin-bottom: 20px;
+    border: 1px solid var(--card-border);
+  }
+  .progress-bar-inner {
+    height: 100%;
+    background: linear-gradient(90deg, var(--accent-dim), var(--accent));
+    transition: width 0.3s ease;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--card-border);
+    border-radius: 16px;
+    padding: 26px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  }
+  .tag-row {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+  }
+  .tag {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    background: rgba(56,189,248,0.12);
+    color: var(--accent);
+    border: 1px solid rgba(56,189,248,0.35);
+    padding: 3px 10px;
+    border-radius: 999px;
+  }
+  .question-text {
+    font-size: 1.15rem;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    white-space: pre-wrap;
+    color: #f8fafc;
+  }
+  .options {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 18px;
+  }
+  .option-btn {
+    text-align: left;
+    background: #0f172a;
+    border: 1.5px solid var(--card-border);
+    color: var(--text);
+    padding: 14px 16px;
+    border-radius: 10px;
+    font-size: 0.98rem;
+    cursor: pointer;
+    transition: border-color 0.15s, background 0.15s, transform 0.1s;
+    line-height: 1.4;
+    white-space: pre-wrap;
+    font-family: inherit;
+  }
+  .option-btn:hover:not(:disabled) {
+    border-color: var(--accent);
+    background: #142238;
+  }
+  .option-btn:disabled { cursor: default; }
+  .option-btn.correct {
+    border-color: var(--good);
+    background: var(--good-bg);
+    color: #bbf7d0;
+  }
+  .option-btn.incorrect {
+    border-color: var(--bad);
+    background: var(--bad-bg);
+    color: #fecaca;
+  }
+  .option-btn.dim { opacity: 0.55; }
+  .explanation {
+    background: rgba(56,189,248,0.07);
+    border: 1px solid rgba(56,189,248,0.25);
+    border-radius: 10px;
+    padding: 14px 16px;
+    font-size: 0.92rem;
+    color: #cbd5e1;
+    margin-bottom: 18px;
+    line-height: 1.5;
+  }
+  .explanation b { color: var(--accent); }
+  .actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+  }
+  button.primary {
+    background: var(--accent);
+    color: #04202e;
+    border: none;
+    font-weight: 600;
+    padding: 12px 22px;
+    border-radius: 10px;
+    font-size: 0.98rem;
+    cursor: pointer;
+    transition: filter 0.15s;
+  }
+  button.primary:hover { filter: brightness(1.1); }
+  button.secondary {
+    background: transparent;
+    color: var(--text-dim);
+    border: 1.5px solid var(--card-border);
+    padding: 12px 20px;
+    border-radius: 10px;
+    font-size: 0.9rem;
+    cursor: pointer;
+  }
+  button.secondary:hover { border-color: var(--text-dim); color: var(--text); }
+  .recap h2 {
+    margin-top: 0;
+    color: #fff;
+  }
+  .recap .big-score {
+    font-size: 2.6rem;
+    font-weight: 800;
+    color: var(--accent);
+    margin: 6px 0 2px;
+  }
+  .recap .big-score small {
+    font-size: 1rem;
+    color: var(--text-dim);
+    font-weight: 500;
+  }
+  .topic-list {
+    margin: 16px 0;
+    padding: 0;
+    list-style: none;
+  }
+  .topic-list li {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--card-border);
+    font-size: 0.92rem;
+  }
+  .topic-list li:last-child { border-bottom: none; }
+  .topic-list .miss-count { color: var(--bad); font-weight: 600; }
+  .encouragement {
+    font-size: 1rem;
+    margin: 14px 0;
+    color: #e2e8f0;
+    line-height: 1.5;
+  }
+  .footer-note {
+    text-align: center;
+    color: var(--text-dim);
+    font-size: 0.78rem;
+    margin-top: 26px;
+  }
+  .restart-link {
+    background: none;
+    border: none;
+    color: var(--text-dim);
+    text-decoration: underline;
+    cursor: pointer;
+    font-size: 0.82rem;
+    padding: 4px;
+  }
+  .restart-link:hover { color: var(--text); }
+  @media (max-width: 520px) {
+    .card { padding: 18px; }
+    header h1 { font-size: 1.25rem; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>⚗️ JuiceBox's Unit 5 Reactions FRQ Practice</h1>
+    <div class="sub">200 free-response-style questions · pick the best answer</div>
+  </header>
+
+  <div class="topbar">
+    <span class="stat-pill">Question <b id="statCurrent">0</b> / <span id="statTotal">200</span></span>
+    <span class="stat-pill">Score: <b id="statScore">0</b> / <span id="statAnswered">0</span></span>
+    <button class="restart-link" id="restartTop">Restart session</button>
+  </div>
+  <div class="progress-bar-outer"><div class="progress-bar-inner" id="progressBar" style="width:0%"></div></div>
+
+  <div class="card" id="cardArea">
+    <!-- injected by JS -->
+  </div>
+
+  <div class="footer-note">Questions are randomized from your Unit 5 materials: synthesis, decomposition, single &amp; double replacement, combustion, balancing, states of matter, solubility rules, and physical/chemical change. Good luck tomorrow, JuiceBox!</div>
+</div>
+
+<script src="data.js"></script>
+<script>
+const STORAGE_KEY = "juicebox_u5_frq_v1";
+const BATCH_SIZE = 6;
+const BIG_BATCH_SIZE = 30;
+const TOTAL = QUESTION_BANK.length;
+
+function shuffle(arr) {
+  const a = arr.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+function freshState() {
+  return {
+    order: shuffle(QUESTION_BANK.map(q => q.id)),
+    index: 0,            // how many questions have been answered so far
+    score: 0,
+    answered: 0,
+    missedByTopic: {},   // topic -> count of misses
+    missedByCategory: {},
+    recentBatch: [],     // results (bool) since last 6-recap
+    bigBatch: [],         // results (bool) since last 30-recap
+    currentLocked: false,
+    currentSelected: null,
+    mode: "question"      // question | recap6 | recap30 | final
+  };
+}
+
+function loadState() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (!raw) return freshState();
+    const parsed = JSON.parse(raw);
+    if (!parsed.order || parsed.order.length !== TOTAL) return freshState();
+    return parsed;
+  } catch (e) {
+    return freshState();
+  }
+}
+
+function saveState() {
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+}
+
+let state = loadState();
+
+const byId = {};
+QUESTION_BANK.forEach(q => byId[q.id] = q);
+
+function currentQuestion() {
+  if (state.index >= state.order.length) return null;
+  return byId[state.order[state.index]];
+}
+
+function updateTopStats() {
+  document.getElementById("statCurrent").textContent = Math.min(state.index + (state.mode === "question" ? 1 : 0), TOTAL);
+  document.getElementById("statTotal").textContent = TOTAL;
+  document.getElementById("statScore").textContent = state.score;
+  document.getElementById("statAnswered").textContent = state.answered;
+  const pct = Math.round((state.answered / TOTAL) * 100);
+  document.getElementById("progressBar").style.width = pct + "%";
+}
+
+function pct(n, d) {
+  if (d === 0) return 0;
+  return Math.round((n / d) * 100);
+}
+
+function feedbackLine(p) {
+  if (p >= 90) return "Outstanding, JuiceBox! You've got this locked in.";
+  if (p >= 75) return "Nice work, JuiceBox — solidly on track for tomorrow.";
+  if (p >= 60) return "Decent, JuiceBox, but let's tighten up a few spots before the quiz.";
+  if (p >= 40) return "You're getting there, JuiceBox — focus your review on the misses below.";
+  return "Rough batch, JuiceBox. Let's slow down and really drill the topics below before moving on.";
+}
+
+function topTopicsFromBatch(batchResults) {
+  // batchResults: array of {topic, category, correct}
+  const missCounts = {};
+  batchResults.forEach(r => {
+    if (!r.correct) {
+      const key = r.topic;
+      missCounts[key] = (missCounts[key] || 0) + 1;
+    }
+  });
+  return Object.entries(missCounts).sort((a, b) => b[1] - a[1]);
+}
+
+function renderQuestion() {
+  const q = currentQuestion();
+  const card = document.getElementById("cardArea");
+  if (!q) {
+    renderFinal();
+    return;
+  }
+  card.innerHTML = `
+    <div class="tag-row">
+      <span class="tag">${q.category}</span>
+      <span class="tag">${q.topic}</span>
+    </div>
+    <div class="question-text">${escapeHtml(q.question)}</div>
+    <div class="options" id="optionsArea"></div>
+    <div id="explanationArea"></div>
+    <div class="actions" id="actionsArea"></div>
+  `;
+  const optionsArea = document.getElementById("optionsArea");
+  q.options.forEach((opt, i) => {
+    const btn = document.createElement("button");
+    btn.className = "option-btn";
+    btn.textContent = String.fromCharCode(65 + i) + ")  " + opt;
+    btn.onclick = () => selectOption(i);
+    optionsArea.appendChild(btn);
+  });
+  updateTopStats();
+}
+
+function escapeHtml(str) {
+  const div = document.createElement("div");
+  div.textContent = str;
+  return div.innerHTML;
+}
+
+function selectOption(i) {
+  const q = currentQuestion();
+  if (!q || state.currentLocked) return;
+  state.currentLocked = true;
+  state.currentSelected = i;
+  const isCorrect = (i === q.correct);
+
+  const buttons = document.querySelectorAll(".option-btn");
+  buttons.forEach((btn, idx) => {
+    btn.disabled = true;
+    if (idx === q.correct) {
+      btn.classList.add("correct");
+    } else if (idx === i) {
+      btn.classList.add("incorrect");
+    } else {
+      btn.classList.add("dim");
+    }
+  });
+
+  document.getElementById("explanationArea").innerHTML = `
+    <div class="explanation">
+      <b>${isCorrect ? "Correct, JuiceBox!" : "Not quite, JuiceBox."}</b><br>${escapeHtml(q.explanation)}
+    </div>`;
+
+  document.getElementById("actionsArea").innerHTML = `
+    <button class="primary" id="nextBtn">Next →</button>
+  `;
+  document.getElementById("nextBtn").onclick = () => commitAnswer(isCorrect, q);
+}
+
+function commitAnswer(isCorrect, q) {
+  state.answered += 1;
+  if (isCorrect) state.score += 1;
+  const record = { topic: q.topic, category: q.category, correct: isCorrect };
+  state.recentBatch.push(record);
+  state.bigBatch.push(record);
+  if (!isCorrect) {
+    state.missedByTopic[q.topic] = (state.missedByTopic[q.topic] || 0) + 1;
+    state.missedByCategory[q.category] = (state.missedByCategory[q.category] || 0) + 1;
+  }
+  state.index += 1;
+  state.currentLocked = false;
+  state.currentSelected = null;
+
+  if (state.recentBatch.length >= BATCH_SIZE) {
+    state.mode = "recap6";
+  } else if (state.index >= TOTAL) {
+    state.mode = "final";
+  }
+  saveState();
+  render();
+}
+
+function renderRecap6() {
+  const card = document.getElementById("cardArea");
+  const correctCount = state.recentBatch.filter(r => r.correct).length;
+  const p = pct(correctCount, state.recentBatch.length);
+  const misses = topTopicsFromBatch(state.recentBatch);
+  card.innerHTML = `
+    <div class="recap">
+      <h2>Checkpoint: last ${state.recentBatch.length} questions</h2>
+      <div class="big-score">${correctCount} / ${state.recentBatch.length} <small>(${p}%)</small></div>
+      <div class="encouragement">${feedbackLine(p)}</div>
+      ${misses.length ? `
+        <div style="color:var(--text-dim); font-size:0.9rem; margin-top:10px;">Study these topics before moving on:</div>
+        <ul class="topic-list">
+          ${misses.map(([topic, count]) => `<li><span>${escapeHtml(topic)}</span><span class="miss-count">${count} missed</span></li>`).join("")}
+        </ul>
+      ` : `<div class="encouragement">No misses this round — clean sweep!</div>`}
+      <div class="actions">
+        <button class="primary" id="continueBtn">Continue →</button>
+      </div>
+    </div>
+  `;
+  document.getElementById("continueBtn").onclick = () => {
+    state.recentBatch = [];
+    if (state.bigBatch.length >= BIG_BATCH_SIZE) {
+      state.mode = "recap30";
+    } else if (state.index >= TOTAL) {
+      state.mode = "final";
+    } else {
+      state.mode = "question";
+    }
+    saveState();
+    render();
+  };
+  updateTopStats();
+}
+
+function renderRecap30() {
+  const card = document.getElementById("cardArea");
+  const correctCount = state.bigBatch.filter(r => r.correct).length;
+  const p = pct(correctCount, state.bigBatch.length);
+  const misses = topTopicsFromBatch(state.bigBatch);
+  card.innerHTML = `
+    <div class="recap">
+      <h2>📊 30-Question Report</h2>
+      <div class="big-score">${correctCount} / ${state.bigBatch.length} <small>(${p}%)</small></div>
+      <div class="encouragement">${feedbackLine(p)}</div>
+      <div style="color:var(--text-dim); font-size:0.9rem; margin-top:14px;">Overall running score: <b style="color:var(--accent)">${state.score} / ${state.answered}</b> (${pct(state.score, state.answered)}%)</div>
+      ${misses.length ? `
+        <div style="color:var(--text-dim); font-size:0.9rem; margin-top:14px;">Topics to review before continuing, JuiceBox:</div>
+        <ul class="topic-list">
+          ${misses.map(([topic, count]) => `<li><span>${escapeHtml(topic)}</span><span class="miss-count">${count} missed</span></li>`).join("")}
+        </ul>
+      ` : `<div class="encouragement">No misses in this block — excellent, JuiceBox!</div>`}
+      <div class="actions">
+        <button class="secondary" id="restartBtn2">Restart Session</button>
+        <button class="primary" id="continueBtn30">Continue →</button>
+      </div>
+    </div>
+  `;
+  document.getElementById("continueBtn30").onclick = () => {
+    state.bigBatch = [];
+    state.mode = (state.index >= TOTAL) ? "final" : "question";
+    saveState();
+    render();
+  };
+  document.getElementById("restartBtn2").onclick = restartSession;
+  updateTopStats();
+}
+
+function renderFinal() {
+  const card = document.getElementById("cardArea");
+  const p = pct(state.score, state.answered);
+  const allMisses = Object.entries(state.missedByTopic).sort((a, b) => b[1] - a[1]);
+  const catMisses = Object.entries(state.missedByCategory).sort((a, b) => b[1] - a[1]);
+  card.innerHTML = `
+    <div class="recap">
+      <h2>🏁 Final Results</h2>
+      <div class="big-score">${state.score} / ${state.answered} <small>(${p}%)</small></div>
+      <div class="encouragement">${feedbackLine(p)} You made it through all ${TOTAL} questions — great effort preparing for tomorrow's quiz.</div>
+      ${catMisses.length ? `
+        <div style="color:var(--text-dim); font-size:0.9rem; margin-top:14px;">Weakest categories:</div>
+        <ul class="topic-list">
+          ${catMisses.map(([c, count]) => `<li><span>${escapeHtml(c)}</span><span class="miss-count">${count} missed</span></li>`).join("")}
+        </ul>` : ``}
+      ${allMisses.length ? `
+        <div style="color:var(--text-dim); font-size:0.9rem; margin-top:14px;">Specific topics to restudy:</div>
+        <ul class="topic-list">
+          ${allMisses.map(([t, count]) => `<li><span>${escapeHtml(t)}</span><span class="miss-count">${count} missed</span></li>`).join("")}
+        </ul>` : `<div class="encouragement">Flawless run — no missed topics logged. Go get that quiz, JuiceBox!</div>`}
+      <div class="actions">
+        <button class="primary" id="restartBtnFinal">Restart Practice Session</button>
+      </div>
+    </div>
+  `;
+  document.getElementById("restartBtnFinal").onclick = restartSession;
+  document.getElementById("statCurrent").textContent = TOTAL;
+  updateTopStats();
+}
+
+function restartSession() {
+  if (!confirm("Restart your practice session? This clears your current score and reshuffles all 200 questions.")) return;
+  state = freshState();
+  saveState();
+  render();
+}
+
+function render() {
+  if (state.mode === "recap6") {
+    renderRecap6();
+  } else if (state.mode === "recap30") {
+    renderRecap30();
+  } else if (state.mode === "final" || state.index >= TOTAL) {
+    renderFinal();
+  } else {
+    renderQuestion();
+  }
+}
+
+document.getElementById("restartTop").onclick = restartSession;
+
+render();
+</script>
+</body>
+</html>
